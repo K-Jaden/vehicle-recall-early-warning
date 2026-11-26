@@ -1,0 +1,76 @@
+# 동결 기록: LLM 점수화 기준 v0.7
+# 전체 실행(2026-11-25) 뒤, LLM 변수를 넣은 모델을 학습하기 전에 적었다.
+frozen_on: "2026-11-26"
+decided_by: "점수화 담당자"
+summary: "프롬프트 v0.7 을 고치지 않고 동결한다. 전체 실행과 설정이 같아 다시 실행하지 않는다."
+meaning: "동결은 기준을 더 바꾸지 않는다는 뜻이다. 사람 검증을 통과했다는 뜻이 아니다."
+
+frozen:
+  prompt: configs/prompts/complaint_scoring_v0.7.md
+  call:
+    provider: gemini
+    model: gemini-2.5-flash-lite      # 모델 이름만 고정할 수 있다. 전체 실행의 응답 model_version 도 같은 문자열이었다.
+    temperature: 0
+    seed: 42
+    thinking_budget: 0
+    max_tokens: 700
+    text_column: text_masked
+  sha256_12:                          # 줄바꿈을 LF 로 읽은 내용의 해시
+    "configs/prompts/complaint_scoring_v0.7.md": "d5410702725b"
+    "src/llm_scoring.py": "2f03b04e2f74"                    # 출력 형식과 값 검사
+    "src/llm_backends/gemini_backend.py": "9e24087cc2ee"
+    "scripts/score_complaints.py": "82443d797bc2"           # 기본 프롬프트는 v0.1 이라 --prompt 로 v0.7 을 지정해야 한다
+    "src/text_prep.py": "ee5fa05b787d"                      # 마스킹
+    "scripts/build_llm_features.py": "c84772c9f1e8"         # 집계
+    "configs/component_groups.yaml": "d61033e0ea4d"         # 부품군 표
+  note: "코드 파일의 설명글에 남은 'v0.1-provisional', '임시' 표현은 해시가 바뀌지 않게 고치지 않았다. 현재 상태는 이 파일을 따른다."
+
+full_run:
+  run_on: "2026-11-25"
+  scores: "data/interim/llm/full_g25fl_v0.7.jsonl"          # git 밖
+  files_sha256_12:                                          # 파일 바이트 그대로의 해시
+    "data/interim/complaints_prepared.parquet": "b9155bcdf96d"
+    "data/interim/llm/full_g25fl_v0.7.jsonl": "c79d50033d96"
+    "data/processed/llm_scores_g25fl_v0.7.csv": "56d56361f967"
+    "data/processed/llm_features_g25fl_v0.7_monthly.csv": "f60775d979a5"
+    "data/processed/llm_features_g25fl_v0.7_quarterly.csv": "9603be3e41e4"
+  counts: {target: 63510, succeeded: 63508, failed: 2, unscorable: 3727, scorable: 59781}
+  severity_of_scorable: {"0": 1799, "1": 19812, "2": 17141, "3": 21029}
+  failed_note: "2건은 출력 한도(700토큰)에 걸렸다. 다시 시도해도 같았고, 설정을 바꾸지 않고 점수 없음으로 둔다."
+  quote_in_source: "근거 인용이 원문에 그대로 있는 비율은 심각도 94.3%, 재발 95.2% (scripts/check_scoring_run.py)"
+
+seen_before_freeze:
+  - "개발 48건의 사람 라벨 비교와 두 번째 라벨러 29건 비교."
+  - "전체 실행의 점수 분포 (2022~2025년을 포함한 연도별 값까지). 이를 보고 프롬프트를 고치지 않았다."
+  - "2015~2020년의 신고 수와 2점 이상 건수의 상관 (리콜 정답은 쓰지 않았다)."
+  - "점수화 작업에서는 LLM 변수를 넣은 모델을 학습하지 않았고, 그런 모델의 성능을 받아 본 적도 없다."
+
+human_comparison:
+  pass_bar: "두지 않았다. 수치와 95% 구간만 보고하고 '검증 통과'라고 말하지 않는다."
+  scope: "점수 불가와 심각도 두 항목만 비교했다. 고장 유형, 주행 상황, 재발, 구체성은 사람 검증이 없다."
+  dev48:
+    record: "configs/freeze/pilot48_v0.7.yaml"
+    report: "reports/pilot48-v0.7-eval.md"
+    result: "둘 다 점수를 준 44건에서 2점 이상 여부 일치 0.80 (95% 0.68~0.91), kappa 0.56 (0.32~0.78), QWK 0.57 (0.34~0.78), 정확 일치 0.61, LLM - 사람 평균 +0.50. 사람이 2점 이상으로 본 25건은 LLM 도 모두 2점 이상, 사람이 0~1점으로 본 19건 중 9건은 LLM 이 2점 이상."
+  second_labeler29:
+    report: "reports/pilot29-second-labeler.md"
+    result: "29건 중 비교하는 두 쪽이 모두 점수를 준 글(비교마다 26건)에서 2점 이상 여부 kappa 는 사람끼리 0.84, 둘째 라벨러 대 LLM 0.58, 첫째 라벨러 대 LLM 0.58. 구간이 겹치고 차이의 구간은 계산하지 않았다."
+
+not_done:
+  - "검증용 139건의 사람 라벨 비교. 이 139건은 평가에 쓰지 않았다. 원하면 동결한 설정을 그대로 두고 나중에 한 번 비교하는 데 쓸 수 있다(선택 사항). 그러려면 라벨러가 라벨을 끝내기 전까지 이 글들의 LLM 점수를 보지 않아야 한다."
+  - "같은 실제 글을 v0.7 로 반복 실행해 점수가 같은지 확인. 규칙 개선 중 합성 시험지의 반복 실행에서는 같았다 (DECISIONS.md 2026-11-24)."
+  - "마스킹 전후 비교와 사전지식 누수 확인(차종 · 리콜을 맞혀 보게 하는 시험)."
+  - "다른 모델과의 비교."
+  - "근거 인용이 점수를 뒷받침하는지 30건을 사람이 판정."
+  - "코드북 9절의 나머지 팀 결정 항목(대표 표본 추가, 텍스트만 쓰는 기준선과 순열 플라시보)과 한계 문단 작성."
+
+known_issues:                         # 알고 있지만 고치지 않고 동결했다
+  - "구조 부식에 정비사가 운행하기 위험하다고 한 경우를 2점으로 보는 규칙(사람 라벨 안내의 2점 ⑦)은 v0.7 프롬프트에 문장이 없고 동결 기준에도 넣지 않는다. v0.8 에서 문장을 넣어 봤는데, v0.7 이 해당 합성 사례 2건(T1, T2)에 이미 2점을 주고 있었고 문장을 넣자 무관한 글 5건이 바뀌어 폐기했다. 실제 신고 전체에서 이 유형을 모두 2점으로 주는지는 확인하지 않았다."
+  - "보정 예시 4(신호 대기 중 연기)의 driving_context 가 in_motion 인데, 같은 프롬프트의 정의로는 정지 상태다."
+  - "1점의 '반복 교체 부품' 예에 든 trim 이 0점의 cosmetic trim 과 겹친다."
+  - "점수화와는 별개로, scripts/build_llm_features.py 의 is_ev_model 은 IONIQ HYBRID 111건과 IONIQ PLUG-IN HYBRID 21건도 True 로 적는다. 점수와 집계 건수에는 쓰이지 않는다."
+
+change_rule:
+  - "점수 기준(프롬프트, 출력 형식, 모델, 호출 설정, 마스킹)을 바꾸면 새 버전 번호를 붙이고 전체를 다시 실행한다. 버전이 다른 점수를 섞어 쓰지 않는다."
+  - "LLM 변수를 넣은 모델의 성능, 특히 2022~2025년 평가 구간 성능을 보고 프롬프트를 고치지 않는다."
+  - "모델에 어떤 점수 변수를 넣을지는 동결 대상이 아니다. 학습 구간(2015~2020)과 2021년 검증 구간에서 정한다."

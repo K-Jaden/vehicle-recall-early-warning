@@ -1,6 +1,6 @@
 # 시스템 구조와 입출력 (Architecture)
 
-- 상태: **v0.1 초안** (2026-11-08). 점수화는 임시(provisional) 코드북 기준이다.
+- 상태: **v0.1 초안** (2026-11-08). LLM 점수화 기준은 2026-11-26에 v0.7로 동결했다 ([`llm-codebook.md`](llm-codebook.md)). 아래의 모델 응답 예시는 동결 전 프롬프트의 응답이다.
 - 이 문서는 신고 글이 어떻게 점수가 되고, 그 점수가 예측 모델의 입력으로 들어가는지를 한눈에 보여 준다. LLM 점수화의 세부 기준은 [`llm-codebook.md`](llm-codebook.md), 제외 사유 코드는 [`filter-criteria.md`](filter-criteria.md), 라벨 · 매칭은 [`matching-rules.md`](matching-rules.md)를 본다.
 
 ## 1. 전체 흐름

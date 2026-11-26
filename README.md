@@ -1,7 +1,7 @@
 # vehicle-recall-early-warning
 Early-warning model that predicts vehicle recalls from NHTSA consumer complaints, LLM-scored symptoms, and manufacturer technical service bulletins.
 
-> **Status:** 초기 단계. 데이터 전처리 · EDA 진행 중이며, `docs/`의 기준 문서는 초안이다 (LLM 점수화 실행 전에 동결한다).
+> **Status:** LLM 점수화 기준은 v0.7로 동결했고(2026-11-26) 전체 점수화를 마쳤다. 필터 · 매칭 기준 문서(`docs/filter-criteria.md`, `docs/matching-rules.md`)는 아직 초안이며, 예측 모델은 초기 시험 단계다.
 
 ## 개요
 
@@ -77,7 +77,7 @@ python scripts/download_data.py --dry-run
 |---|---|
 | [`docs/architecture.md`](docs/architecture.md) | 전체 구조 그림, LLM 입출력 예시, 모델 후보 선정 근거 |
 | [`docs/filter-criteria.md`](docs/filter-criteria.md) | 텍스트 사용 · 제외 기준과 단계별 잔존 건수표 |
-| [`docs/llm-codebook.md`](docs/llm-codebook.md) | LLM 점수 항목 · 척도 · 앵커 · 검증 프로토콜 |
+| [`docs/llm-codebook.md`](docs/llm-codebook.md) | LLM 점수 항목 · 척도 · 앵커 · 검증 프로토콜 (v0.7 동결) |
 | [`docs/matching-rules.md`](docs/matching-rules.md) | 신고 ↔ 리콜 · 기술공지 매칭과 라벨 생성 규칙 |
 | [`docs/validation-literature.md`](docs/validation-literature.md) | 다른 연구는 LLM 점수를 어떻게 검증했나 (조사 보고서, 근거 등급 표기) |
 | [`notebooks/README.md`](notebooks/README.md) | 팀 기준 모델 노트북 설명, LLM 심각도 변수를 붙이는 방법 |
@@ -91,11 +91,11 @@ python scripts/download_data.py --dry-run
 - [ ] EDA (라벨 양성 개수, 신고 희소성, 텍스트 점검)
 - [x] 필터 기준 v0.1 · 전처리 · 마스킹 (`scripts/prepare_scoring_input.py`)
 - [ ] 필터 기준 v1 동결
-- [x] LLM 코드북 v0.1 (임시) · 점수화 스크립트(Gemini 기본, 오프라인 검증 완료 · 실제 호출 10건 시험 성공, 대량 실행은 아직) · 파일럿 표본 / 라벨링 시트
+- [x] LLM 코드북 초안 · 점수화 스크립트(Gemini 기본) · 파일럿 표본 / 라벨링 시트
 - [x] 개발 48건의 사람 라벨과 LLM 점수 비교 (`reports/pilot48-v0.7-eval.md`, 합격선 없음)
-- [ ] LLM 코드북 v1 동결
+- [x] LLM 코드북 · 프롬프트 동결 (v0.7, 2026-11-26. 설정과 하지 않은 검증은 `configs/freeze/scoring_v0.7.yaml`)
 - [ ] 라벨 생성 · 실험 A / B (초기 시험은 `notebooks/`)
-- [x] LLM 점수화 전체 실행 (프롬프트 v0.7, 미동결 임시 결과)
+- [x] LLM 점수화 전체 실행 (프롬프트 v0.7, 63,510건 중 63,508건 성공)
 - [ ] 실험 C / D
 - [ ] 평가 · 한국 리콜 검증
 

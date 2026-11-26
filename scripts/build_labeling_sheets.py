@@ -142,7 +142,7 @@ def build(path: Path, title: str, items: pd.DataFrame, guide: dict, rubric_sha: 
         formula=[f'OR({c_check}2="미완",LEFT({c_check}2,2)="확인")'], fill=PatternFill("solid", bgColor="FCE4D6")))
 
     intro_rows = [["파일", title], ["건수", f"{n}건"],
-                  ["기준 버전", f"{guide['rubric_prompt']} (해시 {rubric_sha}) · 동결 전 후보"],
+                  ["기준 버전", f"{guide['rubric_prompt']} (해시 {rubric_sha}) · 2026-11-26 동결"],
                   ["진행 (자동)", f'=COUNTIF(판정지!{check_range},"OK")&" / {n} 건 입력 완료"']] + guide["howto"]
     write_table(intro, ["항목", "내용"], intro_rows, [18, 110])
 

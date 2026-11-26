@@ -1,7 +1,8 @@
 # 사람 라벨링 안내(한국어). scripts/build_labeling_sheets.py 가 이 파일을 읽어 라벨 시트에 넣는다.
 # 점수 기준의 원본은 rubric_prompt 의 영어 프롬프트다. 여기의 criteria 는 그 옮김이고,
 # 프롬프트에 없는 결정 하나와 원문끼리 어긋나는 곳은 '라벨러 참고'로 따로 표시했다.
-# 상태: v0.7 은 동결 후보다(미동결). 동결 전에 기준이 바뀌면 이 파일과 시트를 다시 만든다.
+# 상태: v0.7 프롬프트는 2026-11-26 에 동결했다(configs/freeze/scoring_v0.7.yaml). 아래의 '2점 ⑦'은 사람 라벨 안내에만 있었고
+# 동결 기준에는 넣지 않는다. 검증 시트를 나중에 쓰려면 이 항목을 어떻게 볼지 먼저 정하고 시트에 적는다.
 
 rubric_prompt: configs/prompts/complaint_scoring_v0.7.md
 

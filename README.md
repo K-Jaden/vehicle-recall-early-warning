@@ -80,6 +80,7 @@ python scripts/download_data.py --dry-run
 | [`docs/llm-codebook.md`](docs/llm-codebook.md) | LLM 점수 항목 · 척도 · 앵커 · 검증 프로토콜 |
 | [`docs/matching-rules.md`](docs/matching-rules.md) | 신고 ↔ 리콜 · 기술공지 매칭과 라벨 생성 규칙 |
 | [`docs/validation-literature.md`](docs/validation-literature.md) | 다른 연구는 LLM 점수를 어떻게 검증했나 (조사 보고서, 근거 등급 표기) |
+| [`notebooks/README.md`](notebooks/README.md) | 팀 기준 모델 노트북 설명, LLM 심각도 변수를 붙이는 방법 |
 | [`DECISIONS.md`](DECISIONS.md) | 설계 결정 기록 |
 
 ## 진행 상태
@@ -91,10 +92,11 @@ python scripts/download_data.py --dry-run
 - [x] 필터 기준 v0.1 · 전처리 · 마스킹 (`scripts/prepare_scoring_input.py`)
 - [ ] 필터 기준 v1 동결
 - [x] LLM 코드북 v0.1 (임시) · 점수화 스크립트(Gemini 기본, 오프라인 검증 완료 · 실제 호출 10건 시험 성공, 대량 실행은 아직) · 파일럿 표본 / 라벨링 시트
-- [ ] 파일럿(개발셋 50건) 모델 비교 · 사람 라벨 일치도
+- [x] 개발 48건의 사람 라벨과 LLM 점수 비교 (`reports/pilot48-v0.7-eval.md`, 합격선 없음)
 - [ ] LLM 코드북 v1 동결
-- [ ] 라벨 생성 · 실험 A / B
-- [ ] LLM 점수화 (임시 v0.1 전체 실행) · 실험 C / D
+- [ ] 라벨 생성 · 실험 A / B (초기 시험은 `notebooks/`)
+- [x] LLM 점수화 전체 실행 (프롬프트 v0.7, 미동결 임시 결과)
+- [ ] 실험 C / D
 - [ ] 평가 · 한국 리콜 검증
 
 ## 라이선스

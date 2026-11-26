@@ -1,0 +1,81 @@
+# 부품 대분류(부품군) 매핑. 팀원 전처리 자료 "매칭 키 확인(2)" 5장의 표를 그대로 옮긴 것이다 (2026-11-10).
+# 바꿀 일이 생기면 코드가 아니라 이 파일을 바꾸고, DECISIONS.md에 이유를 남긴다.
+#
+# 규칙
+#   1. 신고 COMPDESC / 리콜 COMPNAME 에서 첫 ':' 앞까지(L1)를 떼어 대문자로 맞춘다.
+#      (예: "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS" -> "SERVICE BRAKES, HYDRAULIC")
+#   2. groups 에 있는 L1 이름은 그 부품군으로 묶는다.
+#   3. as_is 에 있는 L1 이름은 묶지 않고 이름 그대로 부품군으로 쓴다.
+#   4. exclude 에 있는 L1 이름은 리콜과 연결할 수 없으므로 부품군을 주지 않는다.
+#   5. 위 셋에 없는 이름은 "미분류"로 보고 build 스크립트가 경고한다 (조용히 버리지 않는다).
+#
+# 주의: 이 파일의 "대분류"는 팀원 용어다 (9개 묶음 + 그대로 쓰는 12개).
+#       이전 docs/matching-rules.md 의 "첫 ':' 또는 ',' 앞" 규칙과 다르다.
+#       ',' 로 자르면 "SERVICE BRAKES, HYDRAULIC" 가 "SERVICE BRAKES" 가 되어 규칙이 서로 어긋난다.
+
+groups:
+  ENGINE:
+    - ENGINE
+    - ENGINE AND ENGINE COOLING
+  BRAKES:
+    - SERVICE BRAKES
+    - SERVICE BRAKES, HYDRAULIC
+    - SERVICE BRAKES, AIR
+    - SERVICE BRAKES, ELECTRIC
+    - SERVICE BRAKES, HYDRAULIC; AUTOHOLD BRAKE SYSTEM/BRAKE HOLD
+    - PARKING BRAKE
+    - ELECTRONIC STABILITY CONTROL (ESC)
+    - ELECTRONIC STABILITY CONTROL
+    - TRACTION CONTROL SYSTEM
+  FUEL_PROP:
+    - FUEL/PROPULSION SYSTEM
+    - FUEL SYSTEM, GASOLINE
+    - FUEL SYSTEM, DIESEL
+    - FUEL SYSTEM, OTHER
+    - HYBRID PROPULSION SYSTEM
+  VISIBILITY:
+    - VISIBILITY
+    - VISIBILITY/WIPER
+  LIGHTING:
+    - EXTERIOR LIGHTING
+    - INTERIOR LIGHTING
+  ADAS:
+    - FORWARD COLLISION AVOIDANCE
+    - LANE DEPARTURE
+    - BACK OVER PREVENTION
+  EQUIPMENT:
+    - EQUIPMENT
+    - EQUIPMENT ADAPTIVE/MOBILITY
+  STRUCTURE:
+    - STRUCTURE
+    - ROLLOVER
+  COMMUNICATION:
+    - COMMUNICATION
+    - COMMUNICATIONS
+
+as_is:
+  - ELECTRICAL SYSTEM
+  - POWER TRAIN
+  - STEERING
+  - AIR BAGS
+  - VEHICLE SPEED CONTROL
+  - SUSPENSION
+  - SEAT BELTS
+  - WHEELS
+  - SEATS
+  - LATCHES/LOCKS/LINKAGES
+  - TIRES
+  - TRAILER HITCHES
+
+exclude:
+  # 부품을 모름. 리콜 0건
+  - UNKNOWN OR OTHER
+  - OTHER/I AM NOT SURE
+  # 신고 양식에만 있는 분류. 리콜/TSB 0건 (화재 정보는 FIRE 컬럼으로 이미 반영)
+  - FIRERELATED
+  # 차량이 아니라 카시트 제품 신고. 차량 리콜과 무관
+  - CHILD SEAT
+  - CHEST CLIP, BUCKLE, HARNESS
+  - CARRY HANDLE, SHELL, BASE
+  - INSERT, PADDING
+  - TETHER, LOWER ANCHOR (ON CAR SEAT OR VEHICLE)

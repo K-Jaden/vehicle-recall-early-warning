@@ -1,0 +1,607 @@
+<title>파일럿 라벨링</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* 배치: 위(진행·저장 상태·탭) - 가운데(한 건) - 아래(이전/다음). 한 손으로 누르는 폰 화면 기준 */
+:root {
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#17212b; --muted:#566472; --line:#d5dce3;
+  --accent:#0e6874; --on-accent:#ffffff; --accent-soft:#e1f0f2;
+  --ok:#246b43; --ok-soft:#e0f1e7; --warn:#8a5207; --warn-soft:#fbeed6; --bad:#a8231b; --bad-soft:#fbe2e0;
+  --read:'Atkinson Hyperlegible', system-ui, sans-serif;
+  --ui: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --read-size: 17px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg:#0f151b; --surface:#18212a; --ink:#e7eef4; --muted:#9daab6; --line:#2e3b47;
+  --accent:#63c6d1; --on-accent:#04242a; --accent-soft:#14363d;
+  --ok:#72d097; --ok-soft:#153324; --warn:#eab55c; --warn-soft:#3a2c11; --bad:#ff8f85; --bad-soft:#45201d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg:#0f151b; --surface:#18212a; --ink:#e7eef4; --muted:#9daab6; --line:#2e3b47;
+  --accent:#63c6d1; --on-accent:#04242a; --accent-soft:#14363d;
+  --ok:#72d097; --ok-soft:#153324; --warn:#eab55c; --warn-soft:#3a2c11; --bad:#ff8f85; --bad-soft:#45201d; color-scheme: dark }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--ui); word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { max-width: 640px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+body::before { content:""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--surface); z-index: 10; }
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+header .wrap { padding-block: 8px 0; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.count { font-weight: 700; font-variant-numeric: tabular-nums; }
+.pill { font-size: 12px; padding: 3px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--ink); white-space: nowrap; }
+.pill.ok { background: var(--ok-soft); color: var(--ok); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.pill.bad { background: var(--bad-soft); color: var(--bad); }
+.bar { height: 4px; background: var(--line); border-radius: 4px; margin-top: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); }
+nav { display: grid; grid-template-columns: repeat(4, 1fr); }
+nav button { border: 0; background: none; color: var(--muted); font: inherit; padding: 9px 0; border-bottom: 3px solid transparent; }
+nav button[aria-selected="true"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--accent); }
+main { padding-block: 14px 128px; }
+.banner { border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; background: var(--warn-soft); color: var(--warn); }
+.banner.bad { background: var(--bad-soft); color: var(--bad); }
+.banner.ok { background: var(--ok-soft); color: var(--ok); }
+.meta { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+.meta b { color: var(--ink); font-size: 15px; font-variant-numeric: tabular-nums; }
+.meta .sizes { margin-left: auto; display: flex; gap: 6px; }
+.meta .sizes button { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; font: inherit; min-width: 40px; padding: 4px 8px; }
+.text { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font: var(--read-size)/1.62 var(--read); white-space: pre-wrap; word-break: normal; }
+.mt { display: grid; grid-template-columns: 3fr 2fr; gap: 8px; margin-top: 8px; }
+.mt-btn { display: flex; align-items: center; justify-content: center; min-height: 48px; border: 1.5px solid var(--accent); background: var(--surface); color: var(--accent); border-radius: 12px; font: inherit; font-weight: 700; text-decoration: none; text-align: center; padding: 6px; touch-action: manipulation; }
+.mt-status { margin: 6px 0 0; color: var(--ink); }
+.mt-status:empty { display: none; }
+#g-translator { margin: 8px 0 6px; }
+textarea.offscreen { position: fixed; top: 0; left: 0; width: 1px; height: 1px; min-height: 0; margin: 0; padding: 0; border: 0; opacity: 0; }
+details { margin-top: 8px; }
+summary { color: var(--accent); padding: 6px 0; cursor: pointer; }
+.terms { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px 12px; }
+.term { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.term:last-child { border-bottom: 0; }
+.term .en { font-family: var(--read); font-weight: 700; }
+.term .note { color: var(--muted); font-size: 13px; }
+fieldset { border: 0; padding: 0; margin: 20px 0 0; min-width: 0; }
+legend { font-weight: 700; padding: 0; margin-bottom: 6px; }
+.hint { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+.opts { display: grid; gap: 8px; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); }
+.opt { min-height: 48px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 12px; font: inherit; padding: 6px 4px; touch-action: manipulation; }
+.opt small { display: block; font-size: 11.5px; color: var(--muted); line-height: 1.3; }
+.opt[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
+.opt[aria-pressed="true"] small { color: var(--on-accent); }
+.opts.sev .opt { font-size: 21px; font-weight: 700; min-height: 54px; }
+.rule { padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.rule:last-child { border-bottom: 0; }
+.rule b { display: block; font-size: 12.5px; color: var(--muted); }
+textarea, input[type="search"] { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+textarea { min-height: 64px; resize: vertical; margin-top: 8px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+footer { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); }
+footer .wrap { padding-block: 8px 10px; }
+.missing { font-size: 13px; text-align: center; margin-bottom: 6px; color: var(--warn); min-height: 20px; }
+.missing.ok { color: var(--ok); font-weight: 700; }
+.moves { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+.moves button, .wide { min-height: 50px; border-radius: 12px; font: inherit; font-weight: 700; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); touch-action: manipulation; }
+.moves .next { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.moves button:disabled { opacity: .4; }
+.wide { width: 100%; margin-top: 14px; }
+.grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.cell { min-height: 44px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-variant-numeric: tabular-nums; }
+.cell.done { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); font-weight: 700; }
+.cell.partial { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); font-weight: 700; }
+.cell.flag { text-decoration: underline wavy; text-underline-offset: 4px; }
+.cell.now { outline: 3px solid var(--accent); }
+h2 { font-size: 16px; margin: 22px 0 6px; text-wrap: balance; }
+h2:first-child { margin-top: 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px 12px; }
+.example .en { font-family: var(--read); }
+</style>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <span class="count" id="count">완료 0 / 0</span>
+      <span class="pill" id="sync">연결 중</span>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <nav role="tablist">
+      <button role="tab" id="tab-label" data-view="label" aria-selected="true">라벨</button>
+      <button role="tab" id="tab-rubric" data-view="rubric" aria-selected="false">기준</button>
+      <button role="tab" id="tab-glossary" data-view="glossary" aria-selected="false">용어</button>
+      <button role="tab" id="tab-list" data-view="list" aria-selected="false">목록</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner" class="banner" hidden></div>
+
+  <section id="view-label">
+    <div class="meta">
+      <b id="seq"></b><span id="odino"></span>
+      <span class="sizes"><button id="smaller" aria-label="글자 작게">가−</button><button id="bigger" aria-label="글자 크게">가+</button></span>
+    </div>
+    <div class="text" id="text" lang="en" translate="no"></div>
+    <div class="mt">
+      <a class="mt-btn" id="papago" target="_blank" rel="noopener noreferrer">파파고로 번역</a>
+      <button type="button" class="mt-btn" id="copy">원문 복사</button>
+    </div>
+    <p class="hint mt-status" id="mtStatus" role="status"></p>
+    <div class="opts" id="g-translator" style="--n:1"></div>
+    <p class="hint">파파고가 빈칸이면 붙여넣으세요. 링크를 누르면 이 글(익명 처리)이 네이버로 전송됩니다.</p>
+    <details id="termsBox"><summary id="termsSum"></summary><div class="terms" id="terms"></div></details>
+
+    <fieldset>
+      <legend>점수를 매길 수 있나</legend>
+      <p class="hint">차량 증상이 전혀 없거나 알아볼 수 없는 글만 점수 불가입니다.</p>
+      <div class="opts" id="g-unscorable"></div>
+    </fieldset>
+
+    <div id="scored" hidden>
+      <fieldset>
+        <legend>심각도</legend>
+        <p class="hint">3점부터 차례로 확인해 처음 맞는 점수를 고릅니다.</p>
+        <div class="opts sev" id="g-severity" style="--n:4"></div>
+        <details><summary>심각도 기준 펼치기</summary><div class="card" id="help-severity"></div></details>
+      </fieldset>
+    </div>
+
+    <fieldset>
+      <legend>메모 (필요할 때만)</legend>
+      <div class="opts" id="g-unclear" style="--n:1"></div>
+      <textarea id="memo" placeholder="망설인 이유, 불분명한 문장"></textarea>
+    </fieldset>
+  </section>
+
+  <section id="view-rubric" hidden></section>
+
+  <section id="view-glossary" hidden>
+    <input type="search" id="search" placeholder="영어 표현이나 뜻 검색">
+    <div id="glossaryList"></div>
+  </section>
+
+  <section id="view-list" hidden>
+    <div id="summary"></div>
+    <p class="hint">초록은 완료, 주황은 미완, 물결 밑줄은 불분명 표시입니다.</p>
+    <div class="grid" id="grid"></div>
+    <button class="wide" id="firstOpen">첫 미완 글로 가기</button>
+    <p class="hint" id="syncDetail"></p>
+    <div id="exportBox" hidden>
+      <h2>결과 보내기</h2>
+      <p class="hint">위 표시가 '저장됨'이 아니면 아래 단추로 결과를 복사해, 이 페이지를 보내 준 사람에게 개인 메시지로 붙여넣어 보내세요. 신고 글은 들어가지 않습니다.</p>
+      <button type="button" class="wide" id="exportBtn">결과 복사</button>
+      <p class="hint mt-status" id="exportStatus" role="status"></p>
+      <textarea id="exportText" readonly hidden aria-label="복사할 결과"></textarea>
+    </div>
+  </section>
+</main>
+
+<footer id="footer">
+  <div class="wrap">
+    <div class="missing" id="missing"></div>
+    <div class="moves"><button id="prev">이전</button><button class="next" id="next">다음</button></div>
+  </div>
+</footer>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+"use strict";
+var DATA = JSON.parse(document.getElementById("data").textContent);
+var ITEMS = DATA.items;
+var BY_ID = {};
+ITEMS.forEach(function (it) { BY_ID[it.id] = it; });
+var KEY = DATA.set + ":" + DATA.rubric_sha;
+// shared: 계정 주인이 아닌 사람이 쓰는 페이지. 권한에 따라 서버 저장이 안 될 수 있어 '결과 복사'를 함께 둔다.
+var $ = function (id) { return document.getElementById(id); };
+
+/* ---------- 이 기기 저장 ---------- */
+var localOk = true;
+function readLocal(name, fallback) {
+  try { var v = localStorage.getItem(KEY + ":" + name); return v === null ? fallback : JSON.parse(v); }
+  catch (e) { localOk = false; return fallback; }
+}
+function writeLocal(name, value) {
+  try { localStorage.setItem(KEY + ":" + name, JSON.stringify(value)); }
+  catch (e) { localOk = false; }
+}
+var recs = readLocal("recs", {});
+var pending = readLocal("pending", {});   // 아직 서버에 확인되지 않은 것: id -> updatedAt
+var idx = readLocal("idx", null);
+var fontSize = readLocal("font", 17);
+writeLocal("probe", 1);
+function persist() { writeLocal("recs", recs); writeLocal("pending", pending); }
+
+/* ---------- 라벨 규칙 ---------- */
+// 사람이 매기는 칸은 점수 불가와 심각도 둘이다. 예전 화면에서 저장한 다른 칸은 지우지 않고 그대로 둔다.
+function blank(it) {
+  return { odino: it.id, seq: it.seq, unscorable: null, severity: null, translator: 0, unclear: 0, memo: "" };
+}
+function missingFields(r) {
+  if (!r || r.unscorable === null || r.unscorable === undefined) return ["점수 가능 여부"];
+  if (r.unscorable === 1) return [];
+  return r.severity === null || r.severity === undefined ? ["심각도"] : [];
+}
+function stateOf(id) {
+  var r = recs[id];
+  if (!r) return "empty";
+  if (!missingFields(r).length) return "done";
+  var touched = r.unscorable !== null || r.severity !== null || r.translator || r.unclear || r.memo;
+  return touched ? "partial" : "empty";
+}
+
+/* ---------- 서버 저장 ---------- */
+var db = null, dbPhase = "connecting", blocked = null, slow = false, inflight = {}, timers = {};
+function edit(patch) {
+  var it = ITEMS[idx];
+  var now = Date.now();
+  var r = Object.assign(blank(it), recs[it.id] || {}, patch);
+  r.updatedAt = Math.max(now, ((recs[it.id] || {}).updatedAt || 0) + 1);
+  r.firstAt = r.firstAt || now;
+  r.rubric_sha = DATA.rubric_sha;
+  r.complete = missingFields(r).length === 0;
+  recs[it.id] = r;
+  pending[it.id] = r.updatedAt;
+  userMoved = true;   // 매기는 중에 서버 응답이 와도 보던 글에서 옮기지 않는다
+  persist();
+  schedule(it.id, 900);
+  refresh();
+}
+function schedule(id, delay) {
+  clearTimeout(timers[id]);
+  timers[id] = setTimeout(function () { push(id); }, delay);
+}
+async function push(id) {
+  if (!db || blocked || inflight[id] || !pending[id]) return;
+  inflight[id] = true;
+  var sent = JSON.parse(JSON.stringify(recs[id]));
+  var failed = false;
+  var release = setTimeout(function () { inflight[id] = false; }, 60000);
+  try {
+    await db.doc("labels/" + id).set(sent);
+    if (pending[id] === sent.updatedAt) delete pending[id];
+  } catch (e) {
+    failed = true;
+    var code = (e && e.code) || "unavailable";
+    if (["not_granted", "revoked", "capability_disabled", "capability_removed", "invalid_argument", "transform_error", "quota_exceeded"].indexOf(code) >= 0) blocked = code;
+  } finally {
+    clearTimeout(release);
+    inflight[id] = false;
+    persist();
+    renderStatus();
+    if (pending[id] && !blocked) schedule(id, failed ? 6000 + Math.random() * 3000 : 900);
+  }
+}
+async function flush() {
+  var ids = Object.keys(pending);
+  for (var i = 0; i < ids.length; i++) await push(ids[i]);
+}
+function onSnapshot(snap) {
+  var remote = {};
+  var changedCurrent = false;
+  snap.docs.forEach(function (d) {
+    if (!BY_ID[d.id]) return;
+    var body = JSON.parse(JSON.stringify(d.data()));
+    remote[d.id] = true;
+    var mine = recs[d.id];
+    if (!mine || (body.updatedAt || 0) > (mine.updatedAt || 0)) {
+      recs[d.id] = body;
+      delete pending[d.id];
+      if (ITEMS[idx] && ITEMS[idx].id === d.id) changedCurrent = true;
+    } else if ((body.updatedAt || 0) < (mine.updatedAt || 0)) {
+      pending[d.id] = mine.updatedAt;
+    } else if (!snap.metadata.fromCache && !snap.metadata.hasPendingWrites) {
+      delete pending[d.id];
+    }
+  });
+  if (!snap.metadata.fromCache) {
+    // 이 화면에는 삭제 기능이 없으므로, 서버에 없는 기록은 아직 못 보낸 것으로 보고 다시 보낸다
+    Object.keys(recs).forEach(function (id) { if (!remote[id] && BY_ID[id] && !pending[id]) pending[id] = recs[id].updatedAt; });
+    var first = dbPhase !== "live";
+    dbPhase = "live"; slow = false;
+    if (first && !userMoved) { idx = firstOpenIndex(); changedCurrent = true; }
+  }
+  persist();
+  if (changedCurrent && document.activeElement !== $("memo")) showItem(false); else refresh();
+  if (!snap.metadata.fromCache) flush();
+}
+async function connect() {
+  try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; }
+  catch (e) { db = null; }
+  if (!db) { dbPhase = "none"; renderStatus(); return; }
+  var wait = setTimeout(function () { if (dbPhase !== "live") { slow = true; renderStatus(); } }, 10000);
+  db.collection("labels").onSnapshot(function (s) {
+    if (!s.metadata.fromCache) clearTimeout(wait);
+    onSnapshot(s);
+  }, function (e) { clearTimeout(wait); blocked = (e && e.code) || "unavailable"; renderStatus(); });
+  flush();
+}
+window.addEventListener("online", flush);
+document.addEventListener("visibilitychange", function () { flush(); });
+setInterval(function () { if (Object.keys(pending).length) flush(); }, 20000);
+
+/* ---------- 화면 ---------- */
+function el(tag, cls, text) {
+  var n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+var groups = {};
+function makeGroup(name, options, onPick) {
+  var box = $("g-" + name);
+  groups[name] = options.map(function (o) {
+    var b = el("button", "opt", o.label);
+    b.type = "button";
+    b.id = "opt-" + name + "-" + o.value;
+    if (o.sub) b.appendChild(el("small", "", o.sub));
+    b.addEventListener("click", function () { onPick(o.value); });
+    box.appendChild(b);
+    return { button: b, value: o.value };
+  });
+}
+function single(field) {
+  return function (value) {
+    var r = recs[ITEMS[idx].id] || {};
+    var patch = {};
+    patch[field] = r[field] === value ? null : value;   // 같은 것을 다시 누르면 해제
+    edit(patch);
+  };
+}
+makeGroup("unscorable", [{ value: 0, label: "매길 수 있음" }, { value: 1, label: "점수 불가" }], single("unscorable"));
+makeGroup("severity", [0, 1, 2, 3].map(function (v) { return { value: v, label: String(v) }; }), single("severity"));
+function flag(field) {
+  return function () {
+    var r = recs[ITEMS[idx].id] || {};
+    var patch = {};
+    patch[field] = r[field] ? 0 : 1;
+    edit(patch);
+  };
+}
+makeGroup("unclear", [{ value: 1, label: "글이 불분명함 (확실한 부분만 매김)" }], flag("unclear"));
+makeGroup("translator", [{ value: 1, label: "번역기 사용함", sub: "번역 버튼을 누르면 켜짐 · 눌러서 끄고 켜기" }], flag("translator"));
+$("memo").addEventListener("input", function () { edit({ memo: $("memo").value }); });
+
+/* ---------- 번역 ---------- */
+// 게시한 페이지는 번역 서버를 직접 부를 수 없어 파파고를 새 창으로 연다.
+// 링크에 글을 담는 주소 형식은 공식 문서가 없으므로, 빈칸으로 열려도 붙여넣을 수 있게 원문을 함께 복사한다.
+var PAPAGO = "https://papago.naver.com/?sk=en&tk=ko&st=";
+function copyText(text) {
+  var ta = el("textarea", "offscreen");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  document.body.appendChild(ta);
+  var ok = false;
+  try {
+    ta.focus({ preventScroll: true });
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    ok = document.execCommand("copy");
+  } catch (e) { ok = false; }
+  document.body.removeChild(ta);
+  if (ok) return Promise.resolve(true);
+  try { return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return false; }); }
+  catch (e) { return Promise.resolve(false); }
+}
+function useTranslator() {
+  var at = idx;
+  var copied = copyText(ITEMS[at].text);
+  writeLocal("idx", at);   // 다녀오는 사이 화면이 새로 열려도 같은 글로 돌아온다
+  edit({ translator: 1 });
+  copied.then(function (ok) {
+    if (idx !== at) return;
+    $("mtStatus").textContent = ok ? "원문을 복사했습니다." : "복사가 막혔습니다. 원문을 길게 눌러 복사하세요.";
+  });
+}
+$("papago").addEventListener("click", useTranslator);
+$("copy").addEventListener("click", useTranslator);
+
+function rules(boxId, test) {
+  DATA.criteria.filter(function (c) { return test(c[0]); }).forEach(function (c) {
+    var d = el("div", "rule"); d.appendChild(el("b", "", c[0])); d.appendChild(document.createTextNode(c[1])); $(boxId).appendChild(d);
+  });
+}
+rules("help-severity", function (k) { return k === "심각도 매기는 법"; });
+rules("help-severity", function (k) { return k.indexOf("3점") === 0; });
+rules("help-severity", function (k) { return k.indexOf("2점") === 0; });
+rules("help-severity", function (k) { return k.indexOf("1점") === 0; });
+rules("help-severity", function (k) { return k.indexOf("0점") === 0; });
+rules("help-severity", function (k) { return k === "공통 1" || k === "공통 2" || k === "공통 3" || k === "용어"; });
+
+function section(title, rows) {
+  var root = $("view-rubric");
+  root.appendChild(el("h2", "", title));
+  var card = el("div", "card");
+  rows.forEach(function (row) { card.appendChild(row); });
+  root.appendChild(card);
+}
+function rule(k, v) { var d = el("div", "rule"); d.appendChild(el("b", "", k)); d.appendChild(document.createTextNode(v)); return d; }
+section("매기기 전에", DATA.howto.map(function (h) { return rule(h[0], h[1]); }));
+section("점수 기준", DATA.criteria.map(function (c) { return rule(c[0], c[1]); }));
+section("예시 (합성 글)", DATA.examples.map(function (e, i) {
+  var d = el("div", "rule example");
+  d.appendChild(el("b", "", "예시 " + (i + 1)));
+  d.appendChild(el("div", "en", e[0]));
+  d.appendChild(el("div", "", e[1]));
+  d.appendChild(el("div", "", "정답: " + e[2]));
+  return d;
+}));
+
+function termNode(g) {
+  var d = el("div", "term");
+  d.appendChild(el("div", "en", g[1]));
+  d.appendChild(el("div", "", g[2]));
+  if (g[3]) d.appendChild(el("div", "note", g[3]));
+  return d;
+}
+function renderGlossary() {
+  var q = $("search").value.trim().toLowerCase();
+  var root = $("glossaryList");
+  root.textContent = "";
+  var lastGroup = null, card = null, hits = 0;
+  DATA.glossary.forEach(function (g) {
+    if (q && g.join(" ").toLowerCase().indexOf(q) < 0) return;
+    if (g[0] !== lastGroup) { lastGroup = g[0]; root.appendChild(el("h2", "", g[0])); card = el("div", "card"); root.appendChild(card); }
+    card.appendChild(termNode(g)); hits++;
+  });
+  if (!hits) root.appendChild(el("p", "hint", "찾는 표현이 없습니다. 일반 사전을 쓰세요."));
+}
+$("search").addEventListener("input", renderGlossary);
+renderGlossary();
+
+var view = "label";
+function setView(name) {
+  view = name;
+  ["label", "rubric", "glossary", "list"].forEach(function (v) {
+    $("view-" + v).hidden = v !== name;
+    $("tab-" + v).setAttribute("aria-selected", String(v === name));
+  });
+  $("footer").hidden = name !== "label";
+  if (name === "list") renderList();
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll("nav button").forEach(function (b) { b.addEventListener("click", function () { setView(b.dataset.view); }); });
+
+function firstOpenIndex() {
+  for (var i = 0; i < ITEMS.length; i++) if (stateOf(ITEMS[i].id) !== "done") return i;
+  return ITEMS.length - 1;
+}
+var userMoved = false;
+function go(i) {
+  userMoved = true;
+  idx = Math.max(0, Math.min(ITEMS.length - 1, i));
+  writeLocal("idx", idx);
+  showItem(true);
+}
+function showItem(toTop) {
+  var it = ITEMS[idx];
+  $("seq").textContent = it.seq + " / " + ITEMS.length;
+  $("odino").textContent = "신고번호 " + it.id;
+  $("text").textContent = it.text;
+  if ($("papago").dataset.id !== it.id) {
+    $("papago").dataset.id = it.id;
+    $("papago").href = PAPAGO + encodeURIComponent(it.text);
+    $("mtStatus").textContent = "";
+  }
+  $("termsBox").open = false;
+  $("termsBox").hidden = !it.terms.length;
+  $("termsSum").textContent = "이 글에 나온 용어 " + it.terms.length + "개 뜻 보기";
+  $("terms").textContent = "";
+  it.terms.forEach(function (k) { $("terms").appendChild(termNode(DATA.glossary[k])); });
+  $("memo").value = (recs[it.id] || {}).memo || "";
+  if (toTop) {
+    document.querySelectorAll("#view-label details").forEach(function (d) { d.open = false; });
+    window.scrollTo(0, 0);
+  }
+  refresh();
+}
+function refresh() {
+  var it = ITEMS[idx];
+  var r = recs[it.id] || blank(it);
+  Object.keys(groups).forEach(function (name) {
+    groups[name].forEach(function (o) {
+      var on = name === "unclear" || name === "translator" ? !!r[name] : r[name] === o.value;
+      o.button.setAttribute("aria-pressed", String(on));
+    });
+  });
+  $("scored").hidden = r.unscorable !== 0;
+  var miss = missingFields(recs[it.id]);
+  $("missing").textContent = miss.length ? "남은 칸: " + miss.join(", ") : "이 글은 완료";
+  $("missing").className = "missing" + (miss.length ? "" : " ok");
+  $("prev").disabled = idx === 0;
+  $("next").textContent = idx === ITEMS.length - 1 ? "목록 보기" : "다음";
+  renderStatus();
+  if (view === "list") renderList();
+}
+function counts() {
+  var c = { done: 0, partial: 0, empty: 0 };
+  ITEMS.forEach(function (it) { c[stateOf(it.id)]++; });
+  return c;
+}
+function renderStatus() {
+  var c = counts();
+  $("count").textContent = "완료 " + c.done + " / " + ITEMS.length;
+  $("bar").style.width = (100 * c.done / ITEMS.length) + "%";
+  var waiting = Object.keys(pending).length;
+  var pill = $("sync"), text, cls, banner = "", bannerCls = "";
+  var all = c.done === ITEMS.length;
+  var localOnly = DATA.shared && (blocked || dbPhase === "none");
+  if (localOnly) {
+    text = localOk ? "이 폰에만 저장" : "저장 안 됨"; cls = localOk ? "warn" : "bad";
+    banner = !localOk ? "이 화면에서는 입력이 남지 않습니다. 계속하지 말고, 페이지를 보내 준 사람에게 알려 주세요."
+           : all ? "모두 매겼습니다. 목록 탭의 '결과 복사'를 눌러 보내 주세요."
+           : "서버에는 저장되지 않고 이 폰의 이 브라우저에만 남습니다. 그대로 매기고, 다 한 뒤 목록 탭의 '결과 복사'로 보내 주세요.";
+    bannerCls = localOk ? (all ? "ok" : "") : "bad";
+  } else if (blocked) {
+    text = "서버 저장 실패"; cls = "bad";
+    banner = "서버에 저장할 수 없습니다 (" + blocked + "). " + (localOk ? "입력은 이 기기에 남아 있습니다. " : "입력이 남지 않을 수 있으니 중단하세요. ") + "Claude 계정이 맞는지 확인하고 새로고침하세요.";
+    bannerCls = "bad";
+  } else if (dbPhase === "none") {
+    text = localOk ? "이 기기에만 저장" : "저장 안 됨"; cls = localOk ? "warn" : "bad";
+    banner = localOk ? "서버 저장을 쓸 수 없는 화면입니다. 입력은 이 기기의 이 브라우저에만 남습니다. claude.ai에 로그인한 상태로 다시 열어 주세요."
+                     : "이 화면에서는 입력이 저장되지 않습니다. claude.ai에 로그인한 상태로 다시 열어 주세요.";
+    bannerCls = localOk ? "" : "bad";
+  } else if (waiting) {
+    text = "전송 대기 " + waiting; cls = "warn";
+  } else if (dbPhase === "live" && DATA.shared && !Object.keys(recs).length) {
+    text = "연결됨"; cls = "";   // 아직 써 본 적이 없어 저장이 되는 계정인지 모른다
+  } else if (dbPhase === "live") {
+    text = "저장됨"; cls = "ok";
+  } else {
+    text = slow ? "서버 응답 없음" : "연결 중"; cls = slow ? "warn" : "";
+  }
+  if (!banner && slow) banner = "아직 서버에 연결되지 않았습니다. 보이는 기록이 최신이 아닐 수 있습니다.";
+  if (!banner && all) {
+    banner = waiting ? "모두 매겼습니다. '저장됨'으로 바뀔 때까지 화면을 열어 두세요." : ITEMS.length + "건을 모두 매기고 저장했습니다. " + DATA.tell;
+    bannerCls = waiting ? "" : "ok";
+  }
+  pill.textContent = text; pill.className = "pill " + cls;
+  $("banner").hidden = !banner; $("banner").textContent = banner; $("banner").className = "banner " + bannerCls;
+  $("syncDetail").textContent = localOnly ? "서버에는 저장되지 않았습니다. 아래 '결과 복사'로 보내 주세요."
+    : waiting ? "아직 서버로 못 보낸 글 " + waiting + "건. 연결되면 자동으로 보냅니다." : (dbPhase === "live" ? "모든 입력이 서버에 저장됐습니다." : "");
+}
+
+/* ---------- 결과 보내기 (shared 전용) ---------- */
+function exportPayload() {
+  var rows = ITEMS.filter(function (it) { return recs[it.id]; }).map(function (it) {
+    var r = recs[it.id];
+    return { odino: it.id, seq: it.seq, unscorable: r.unscorable, severity: r.unscorable === 1 ? null : r.severity,
+             translator: r.translator ? 1 : 0, unclear: r.unclear ? 1 : 0, memo: r.memo || "" };
+  });
+  return JSON.stringify({ set: DATA.set, rubric_sha: DATA.rubric_sha, done: counts().done, total: ITEMS.length, labels: rows });
+}
+$("exportBox").hidden = !DATA.shared;
+$("exportBtn").addEventListener("click", function () {
+  var out = exportPayload(), c = counts();
+  var copied = copyText(out);
+  $("exportText").hidden = false;
+  $("exportText").value = out;
+  copied.then(function (ok) {
+    var head = c.done === ITEMS.length ? "" : "아직 " + (ITEMS.length - c.done) + "건이 남았습니다. ";
+    $("exportStatus").textContent = head + (ok ? "복사했습니다. 메시지 창에 붙여넣어 보내세요." : "복사가 막혔습니다. 아래 칸의 글자를 모두 선택해 복사하세요.");
+  });
+});
+function renderList() {
+  var c = counts();
+  $("summary").textContent = "완료 " + c.done + " · 미완 " + c.partial + " · 안 매김 " + c.empty;
+  var grid = $("grid");
+  grid.textContent = "";
+  ITEMS.forEach(function (it, i) {
+    var s = stateOf(it.id);
+    var b = el("button", "cell " + s + ((recs[it.id] || {}).unclear ? " flag" : "") + (i === idx ? " now" : ""), String(it.seq));
+    b.type = "button";
+    b.setAttribute("aria-label", it.seq + "번 " + (s === "done" ? "완료" : s === "partial" ? "미완" : "안 매김"));
+    b.addEventListener("click", function () { setView("label"); go(i); });
+    grid.appendChild(b);
+  });
+}
+$("prev").addEventListener("click", function () { go(idx - 1); });
+$("next").addEventListener("click", function () { if (idx === ITEMS.length - 1) { userMoved = true; setView("list"); } else go(idx + 1); });
+$("firstOpen").addEventListener("click", function () { var i = firstOpenIndex(); setView("label"); go(i); });
+function applyFont() { document.documentElement.style.setProperty("--read-size", fontSize + "px"); writeLocal("font", fontSize); }
+$("smaller").addEventListener("click", function () { fontSize = Math.max(14, fontSize - 1); applyFont(); });
+$("bigger").addEventListener("click", function () { fontSize = Math.min(24, fontSize + 1); applyFont(); });
+
+applyFont();
+if (typeof idx !== "number" || idx < 0 || idx >= ITEMS.length) idx = firstOpenIndex(); else userMoved = true;
+showItem(false);
+connect();
+})();
+</script>

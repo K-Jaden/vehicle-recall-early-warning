@@ -1,0 +1,107 @@
+# 동결 기록: 개발 48건의 사람 라벨과 비교할 LLM 설정, 그리고 비교 방법.
+# LLM 점수를 보기 전에 적었다. 점수를 본 뒤에 설정이나 방법을 바꾸면 이 48건은 '안 쓴 표본'이 아니게 된다.
+frozen_on: "2026-11-25"
+state: "채점 완료(2026-11-25, 라벨 두 번째 판을 고정한 뒤 한 번 실행, 48 / 48 성공). 아래 설정과 지표는 채점 전에 적은 것이다."
+result: {scores: "data/interim/llm/pilot48_g25fl_v0.7.jsonl", sha256_12: "ba482f2e77cc", report: "reports/pilot48-v0.7-eval.md", script: "scripts/evaluate_pilot48.py"}
+
+labels_second:                      # 주 결과에 쓰는 판 (primary). 첫 판의 결과도 함께 보고한다.
+  json: "data/interim/labeling/labels_dev48_A_second.json"
+  json_sha256_12: "e259a02621bd"
+  csv: "data/interim/labeling/labels_dev48_A_second.csv"
+  csv_sha256_12: "bbb6b5e5e6f4"
+  how: "첫 판 고정 뒤, 라벨러 메모에 적힌 처리(리콜 관련 글은 점수 불가)가 기준(차량 증상이 전혀 없거나 알아볼 수 없을 때만 점수 불가)과 다른 것을 Claude 가 알렸다. 근거로 든 것은 라벨러의 메모와 점수 불가 표시였고, 이때 원문은 열지 않았다. 라벨러가 첫 판의 점수 불가 11건 전부를 '실제로 일어난 증상이 하나라도 있는가'로 다시 봤다. 10건이 점수 가능으로 바뀌고 1건은 그대로였으며, 나머지 37건은 바뀌지 않았다. LLM 점수를 보기 전이다."
+  counts: "점수 불가 1. 심각도 0점 7, 1점 15, 2점 7, 3점 18 (2점 이상 25 / 47)."
+  unscorable_note: "점수 불가가 1건이라 점수 불가 일치는 건수 표만 보고하고, 일치율이나 kappa 를 성능 근거로 쓰지 않는다."
+
+labels_first:                       # data/interim 은 git 밖이라 해시를 여기에 남긴다
+  json: "data/interim/labeling/labels_dev48_A_frozen.json"
+  json_sha256_12: "7cbf931daccc"
+  csv: "data/interim/labeling/labels_dev48_A_frozen.csv"
+  csv_sha256_12: "e34e44453cac"
+  note: "48건 모두 두 칸 완료. translator=1 이 46건이라 번역 사용 여부로 나눈 비교는 하지 않고 건수만 적는다."
+
+scoring:
+  provider: gemini
+  model: gemini-2.5-flash-lite      # 모델 이름만 고정할 수 있다. 응답의 model_version 을 결과에 남긴다.
+  temperature: 0
+  seed: 42
+  thinking_budget: 0
+  max_tokens: 700
+  text_column: text_masked
+  prompt: configs/prompts/complaint_scoring_v0.7.md
+  sha256_12:                        # 줄바꿈을 LF 로 읽은 내용의 해시
+    prompt: "d5410702725b"
+    "src/llm_scoring.py": "2f03b04e2f74"
+    "src/llm_backends/gemini_backend.py": "9e24087cc2ee"
+  run_rule: "한 번 돌린 결과를 쓴다. 결과를 보고 다시 돌려 바꾸지 않는다. 오류로 점수가 안 나온 글만 같은 설정으로 다시 돌린다."
+
+human_labels:
+  fields: [unscorable, potential_severity]
+  labeler_a: "비공개 라벨링 페이지 (저장소에 올린 판에서는 주소를 뺐다)"
+  aid: "번역기(파파고) 보조 가능. 글마다 translator 0/1 을 남긴다. 구글 번역은 쓰지 않도록 안내했다."
+  translator_used: "파파고만 (2026-11-25 라벨러 확인, 점수화 전)"
+  rubric: configs/labeling/guide_ko.yaml
+  before_scoring: "라벨 원본을 파일로 내려받아 해시를 남기고 고정한 뒤에 점수화한다."
+
+evaluation_set:
+  source: "파일럿 개발 50건 중 점수화 대상 48건 (층 할당 표본, 전체를 대표하지 않는다)"
+  n: 48
+  ids_sha256_12: "f01e0554adc8"        # 정렬한 ODINO 를 줄바꿈으로 이은 문자열
+  odino: [
+    "11580636", "11526901", "11693389", "11568210", "11128439", "11707684",
+    "11681990", "11493429", "11451321", "11524697", "11418246", "11672567",
+    "11427980", "11154121", "11124410", "11580701", "11524781", "11477815",
+    "11567031", "11233455", "11498438", "11491182", "11588872", "11406745",
+    "11592670", "11501278", "11395154", "11551311", "11656206", "11499327",
+    "11252291", "11084654", "11603404", "11141847", "11307084", "11485386",
+    "11448537", "11570965", "10913648", "11363355", "11377625", "11701032",
+    "10960134", "11571634", "11567398", "10937403", "11374038", "11210144"]
+
+report:                             # 아래 값은 좋게 나오든 나쁘게 나오든 모두 보고한다
+  primary: "심각도 2 이상 여부의 일치율과 Cohen kappa (사람과 LLM 이 둘 다 점수 가능으로 본 글)"
+  also:
+    - "점수 불가 일치 (48건 전체, 2x2 표)"
+    - "심각도 QWK, 정확 일치, MAE, 4x4 혼동표, 평균 차이(LLM - 사람)"
+    - "bootstrap 95% 구간"
+  subsets:
+    - "'글이 불분명함' 표시를 넣은 값과 뺀 값"
+    - "번역기를 쓴 글과 안 쓴 글 (수가 적으면 건수만)"
+    - "메모에 '⑦'을 적은 글을 넣은 값과 뺀 값"
+  disagreements: "어긋난 글을 읽고 조정한 값은 처음 값과 따로 보고한다. 처음 라벨은 고치지 않는다."
+  pass_bar: "두지 않는다 (2026-11-25, 점수를 보기 전에 점수화 담당자가 결정). 수치와 95% 구간만 보고하고 검증 통과라고 말하지 않는다."
+
+differs_from_codebook_7_1:
+  - "원래 계획은 개발 50건으로 다듬고 검증 150건으로 한 번 평가하는 것이다. 여기서는 v0.7 을 더 고치지 않고 개발 48건을 평가에 쓴다. 이 48건은 v0.7 을 만드는 데 쓰지 않았고 점수화한 적도 없다."
+  - "검증 139건은 쓰지 않으며 열지 않은 채 둔다."
+  - "사람 검증은 두 칸뿐이다. 고장 유형, 맥락, 재발, 구체성은 사람 검증이 없다고 적는다."
+  - "표본이 작아 큰 실패만 걸러 낸다. 코드북 7-4 가정(참값 QWK 0.65)에서 50건의 95% 반폭은 약 0.16 이다."
+
+known_mismatches:                   # 프롬프트는 고치지 않고 기록만 한다
+  - "구조 부식 · 운행 금지 판정을 2점으로 보는 규칙(2점 ⑦)은 사람 기준에만 있고 v0.7 영어 프롬프트에는 없다."
+  - "v0.7 의 1점 '반복 교체 부품' 예의 trim 이 0점의 cosmetic trim 과 겹친다."
+
+exposure:
+  - "Claude 가 폰 페이지를 게시하기 전에 개인정보를 확인하려고 48건 원문을 읽었다(v0.7 을 쓴 뒤). 그 뒤 프롬프트는 바꾸지 않았고, 이 글들의 점수나 해석은 라벨러에게 말하지 않았다."
+
+second_labeler:                     # 팀원 라벨이 생기기 전에 적었다 (2026-11-25)
+  decided: "LLM 점수와 A 라벨의 불일치를 본 뒤에 추가하기로 했다. 처음 계획의 분석이 아니라 불일치의 원인을 가늠하려는 추가 분석이다."
+  set: "pilot_1_dev_B 29건 (모두 평가 48건 안에 있다)"
+  page: "scripts/build_labeling_page.py --labeler B. A 의 라벨, LLM 점수, 평가 결과는 싣지 않는다."
+  blind: "B 는 다 매길 때까지 A 의 라벨과 LLM 결과를 보지 않는다. 이미 들었다면 그렇게 적는다."
+  same_as_A: "두 칸, 같은 점수 기준, 파파고 허용. 안내에 A 가 다시 볼 때 쓴 질문(실제로 일어난 증상이 하나라도 있는가)을 넣었다."
+  report:
+    - "같은 29건에서 A(두 번째 판) 대 B, LLM 대 B, 참고로 A 대 LLM: 2점 이상 여부 일치율과 kappa, 심각도 QWK, 정확 일치, 평균 차이, 점수 불가 2x2 표, bootstrap 95% 구간"
+    - "A 와 LLM 의 심각도가 2점 경계에서 갈린 글과 점수가 다른 글에서 B 가 A 쪽, LLM 쪽, 둘 다 아닌 쪽인 건수"
+  limits: "B 는 정답이 아니다. 주 결과(A 두 번째 판 대 LLM, 48건)는 바꾸지 않는다. B 라벨은 받은 그대로 고정한다."
+  received:                         # 비교를 돌리기 전에 적었다 (2026-11-25)
+    json: "data/interim/labeling/labels_dev29_B_frozen.json"
+    json_sha256_12: "a9d2adf2809d"
+    csv: "data/interim/labeling/labels_dev29_B_frozen.csv"
+    csv_sha256_12: "492ce66088e8"
+    page: "비공개 라벨링 페이지 (저장소에 올린 판에서는 주소를 뺐다)"
+    counts: "29건 모두 두 칸 완료. 점수 불가 3. 심각도 0점 4, 1점 7, 2점 1, 3점 14. translator=1 26건, 불분명 0, 메모 0."
+    who: "서버 기록에는 작성자가 남지 않는다. 점수화 담당자가 2026-11-25 에 '팀원이 따로 매김(48건 라벨과 LLM 결과를 보거나 듣지 않음)'이라고 확인했다. 이 확인이 유일한 근거다."
+    not_checked: "팀원이 쓴 번역 도구가 파파고뿐인지, 팀원이 어떤 방법으로 페이지에 쓸 수 있었는지는 확인하지 않았다."
+  # 저장소에 올린 판은 개인별 작업 기록을 빼서 report_sha256_12 가 지금 파일과 다르다
+  result: {report: "reports/pilot29-second-labeler.md", report_sha256_12: "de09813c220c", script: "scripts/compare_pilot_second_labeler.py", detail: "data/interim/labeling/pilot29_three_way.csv"}
+  added_after_results: "셋 다 점수를 준 같은 글끼리의 값, '둘 다 아님'의 위치, 점수 불가에서 갈린 글, A 가 다시 본 글에서 B 의 판단은 사전에 적지 않은 값이다. 보고서에도 그렇게 표시했다."

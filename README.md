@@ -25,6 +25,8 @@ Early-warning model that predicts vehicle recalls from NHTSA consumer complaints
 
 단순 기준선(신고 건수 상위 k개)을 못 이기면 모델을 쓸 이유가 없으므로 반드시 함께 비교한다.
 
+**LLM의 역할은 신고 글 점수화 하나뿐이다.** 신고와 리콜의 매칭은 부품 이름 규칙으로 하고, 라벨은 첫 리콜만 사용한다 (`docs/matching-rules.md`). 전체 흐름과 입출력 예시는 [`docs/architecture.md`](docs/architecture.md)를 본다.
+
 ## 평가
 
 - 시간 순서 분할: 학습 2015–2020 / 검증 2021 / 평가 2022–2025 (무작위 섞기 없음, `configs/split.yaml`)
@@ -73,9 +75,11 @@ python scripts/download_data.py --dry-run
 
 | 문서 | 내용 |
 |---|---|
+| [`docs/architecture.md`](docs/architecture.md) | 전체 구조 그림, LLM 입출력 예시, 모델 후보 선정 근거 |
 | [`docs/filter-criteria.md`](docs/filter-criteria.md) | 텍스트 사용 · 제외 기준과 단계별 잔존 건수표 |
 | [`docs/llm-codebook.md`](docs/llm-codebook.md) | LLM 점수 항목 · 척도 · 앵커 · 검증 프로토콜 |
 | [`docs/matching-rules.md`](docs/matching-rules.md) | 신고 ↔ 리콜 · 기술공지 매칭과 라벨 생성 규칙 |
+| [`docs/validation-literature.md`](docs/validation-literature.md) | 다른 연구는 LLM 점수를 어떻게 검증했나 (조사 보고서, 근거 등급 표기) |
 | [`DECISIONS.md`](DECISIONS.md) | 설계 결정 기록 |
 
 ## 진행 상태
@@ -84,10 +88,13 @@ python scripts/download_data.py --dry-run
 - [x] 레포 템플릿
 - [ ] 데이터 다운로드 · 기술공지 / 국내 리콜 URL 확정
 - [ ] EDA (라벨 양성 개수, 신고 희소성, 텍스트 점검)
+- [x] 필터 기준 v0.1 · 전처리 · 마스킹 (`scripts/prepare_scoring_input.py`)
 - [ ] 필터 기준 v1 동결
+- [x] LLM 코드북 v0.1 (임시) · 점수화 스크립트(Gemini 기본, 오프라인 검증 완료 · 실제 호출 10건 시험 성공, 대량 실행은 아직) · 파일럿 표본 / 라벨링 시트
+- [ ] 파일럿(개발셋 50건) 모델 비교 · 사람 라벨 일치도
 - [ ] LLM 코드북 v1 동결
 - [ ] 라벨 생성 · 실험 A / B
-- [ ] LLM 점수화 · 실험 C / D
+- [ ] LLM 점수화 (임시 v0.1 전체 실행) · 실험 C / D
 - [ ] 평가 · 한국 리콜 검증
 
 ## 라이선스

@@ -1,0 +1,806 @@
+﻿CAMPNO,리콜신고일,차주통지일,브랜드,차종,연식,부품,결과 설명,운행 중지 권고,실외 주차 권고,위험 이유
+15V015000,20150116,20150220,KIA,FORTE,2014,ELECTRICAL SYSTEM,"If the cooling fan resistor overheats and melts, there is an increased risk of a vehicle fire.",No,No,화재
+15V218000,20150413,20150604,HYUNDAI,ACCENT,2015,AIR BAGS,"If the ODS fails to detect that the seat is occupied by a child restraint seat, the front air bag will not be deactivated and, in the event of a crash necessitating front air bag deployment, the air bag deployment could cause increased risk of injury to the occupant in the child restraint seat.",No,No,에어백
+15V568000,20150910,20160106,HYUNDAI,SONATA,2011,ENGINE,"Engine failure would result in a vehicle stall, increasing the risk of a crash.  ",No,No,시동 꺼짐 · 동력 상실
+15V568000,20150910,20160106,HYUNDAI,SONATA,2012,ENGINE,"Engine failure would result in a vehicle stall, increasing the risk of a crash.  ",No,No,시동 꺼짐 · 동력 상실
+15V756000,20151116,20151230,HYUNDAI,GENESIS COUPE,2013,POWER TRAIN,"If the rear differential loosens from its mounting position, the driveshaft may disconnect from the differential, resulting in a loss of propulsion and an increased risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+15V756000,20151116,20151230,HYUNDAI,GENESIS COUPE,2013,SUSPENSION,"If the rear differential loosens from its mounting position, the driveshaft may disconnect from the differential, resulting in a loss of propulsion and an increased risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+15V756000,20151116,20151230,HYUNDAI,GENESIS COUPE,2014,POWER TRAIN,"If the rear differential loosens from its mounting position, the driveshaft may disconnect from the differential, resulting in a loss of propulsion and an increased risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+15V756000,20151116,20151230,HYUNDAI,GENESIS COUPE,2014,SUSPENSION,"If the rear differential loosens from its mounting position, the driveshaft may disconnect from the differential, resulting in a loss of propulsion and an increased risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+15V756000,20151116,20151230,HYUNDAI,GENESIS COUPE,2015,POWER TRAIN,"If the rear differential loosens from its mounting position, the driveshaft may disconnect from the differential, resulting in a loss of propulsion and an increased risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+15V756000,20151116,20151230,HYUNDAI,GENESIS COUPE,2015,SUSPENSION,"If the rear differential loosens from its mounting position, the driveshaft may disconnect from the differential, resulting in a loss of propulsion and an increased risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+15V864000,20151222,20160219,HYUNDAI,GENESIS,2015,TIRES,"Tire sidewall cracks could cause a rupture during use, resulting in a rapid air loss and loss of vehicle control, increasing the risk of a crash.",No,No,조향 상실
+16V231000,20160421,20160506,KIA,OPTIMA,2016,AIR BAGS,If the second stage air bag does not deploy it increases the risk of injury or death.,No,No,에어백
+16V232000,20160421,20160615,HYUNDAI,ELANTRA,2017,AIR BAGS,An air bag that does not inflate increases the risk of injury.,No,No,에어백
+16V232000,20160421,20160615,HYUNDAI,SONATA HYBRID,2016,AIR BAGS,An air bag that does not inflate increases the risk of injury.,No,No,에어백
+16V232000,20160421,20160615,HYUNDAI,SONATA,2015,AIR BAGS,An air bag that does not inflate increases the risk of injury.,No,No,에어백
+16V232000,20160421,20160615,HYUNDAI,SONATA,2016,AIR BAGS,An air bag that does not inflate increases the risk of injury.,No,No,에어백
+16V387000,20160601,20160727,KIA,SEDONA,2007,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V387000,20160601,20160727,KIA,SEDONA,2006,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V387000,20160601,20160727,KIA,SEDONA,2008,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V387000,20160601,20160727,KIA,SEDONA,2009,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V387000,20160601,20160727,KIA,SEDONA,2010,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V387000,20160601,20160727,KIA,SEDONA,2011,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V387000,20160601,20160727,KIA,SEDONA,2012,SUSPENSION,"A broken control arm can result in the loss of control of the vehicle, increasing the risk of a crash.",No,No,조향 상실
+16V615000,20160824,20161014,HYUNDAI,SONATA,2016,AIR BAGS,A frontal air bag that does not adequately protect the driver's neck may increase their risk of injury in the event of a crash.,No,No,에어백
+16V705000,20161003,20161130,KIA,OPTIMA,2016,POWER TRAIN,"If the driveshaft cracks and separates from the vehicle, it will not be able to move forward.  Additionally, if the parking brake is not applied upon exiting the vehicle, the vehicle may roll.  Either scenario can increase the risk of a crash.",No,No,의도치 않은 움직임
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2010,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2011,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2013,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2014,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2015,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2016,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V722000,20161007,20161129,HYUNDAI,GENESIS COUPE,2012,AIR BAGS,"In the event of a crash necessitating deployment of the passenger frontal air bag, the disconnected OCS would, by default,  cause the first stage, and only the first stage, of the air bag to deploy, whether there is a child seat in the front seat and the bag should not deploy or if the crash is severe and both stages should deploy.  Either scenario increases the risk of injury to the front seat occupant.   ",No,No,에어백
+16V815000,20161110,20161228,KIA,SPORTAGE,2008,ELECTRICAL SYSTEM,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,No,화재
+16V815000,20161110,20161228,KIA,SPORTAGE,2009,ELECTRICAL SYSTEM,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,No,화재
+16V956000,20161230,20170213,HYUNDAI,SONATA,2017,AIR BAGS,"In the event of a crash, an air bag that does not inflate fully increases the risk of injury.",No,No,에어백
+16V956000,20161230,20170213,HYUNDAI,ELANTRA,2017,AIR BAGS,"In the event of a crash, an air bag that does not inflate fully increases the risk of injury.",No,No,에어백
+17V007000,20170106,20170110,KIA,OPTIMA,2016,AIR BAGS,"In the event of a crash, an air bag that does not inflate fully increases the risk of injury.",No,No,에어백
+17V063000,20170126,20170206,HYUNDAI,ELANTRA,2017,BRAKES,"A loss of power brake assist can lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+17V190000,20170316,20170417,KIA,CADENZA,2017,BRAKES,"Reduced braking performance can lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+17V532000,20170828,20171127,HYUNDAI,IONIQ ELECTRIC,2017,FUEL_PROP,"If coolant contacts the EPCU, a stall may result, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+17V577000,20170920,20171106,HYUNDAI,SANTA FE SPORT,2018,SUSPENSION,"If the coil spring fractures, it can puncture the tire, causing a loss of vehicle control and increasing the risk of a crash.",No,No,조향 상실
+17V578000,20170920,20171106,HYUNDAI,SANTA FE,2017,ENGINE,"The engine bearing wear may cause the vehicle to stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+17V586000,20170921,20171106,KIA,SORENTO,2017,ENGINE,"If the crankshaft fails, the engine will stall, increasing the risk of a crash.  A failed crankshaft also increases the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+17V801000,20171213,20180205,HYUNDAI,SANTA FE SPORT,2018,AIR BAGS,"If the component detaches during deployment, the curtain air bag may not inflate properly during a crash, increasing the risk of injury.  Additionally, if the detached component were to enter the vehicle occupant compartment, there could be an increased risk of occupant injury.",No,No,에어백
+18V026000,20180109,20180219,HYUNDAI,AZERA,2009,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V026000,20180109,20180219,HYUNDAI,AZERA,2010,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V026000,20180109,20180219,HYUNDAI,SONATA,2006,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V026000,20180109,20180219,HYUNDAI,AZERA,2006,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V026000,20180109,20180219,HYUNDAI,AZERA,2007,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V026000,20180109,20180219,HYUNDAI,AZERA,2008,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V026000,20180109,20180219,HYUNDAI,AZERA,2011,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+18V118000,20180217,20180326,HYUNDAI,SANTA FE,2018,STEERING,A steering wheel separation while driving can cause a loss of vehicle control and increase the risk of a crash.,No,No,조향 상실
+18V137000,20180227,20181015,HYUNDAI,SONATA HYBRID,2011,AIR BAGS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA HYBRID,2011,SEAT BELTS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA HYBRID,2012,AIR BAGS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA HYBRID,2012,SEAT BELTS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA,2012,AIR BAGS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA,2012,SEAT BELTS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA,2011,AIR BAGS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA,2011,SEAT BELTS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA,2013,AIR BAGS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V137000,20180227,20181015,HYUNDAI,SONATA,2013,SEAT BELTS,"If the frontal air bags, seat belt pretensioners, and side air bags are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V161000,20180308,20180503,KIA,OPTIMA,2018,FUEL_PROP,"If the VPD activates while the vehicle is being operated in Electric Vehicle (EV) mode, there may be a loss of power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+18V161000,20180308,20180503,KIA,OPTIMA,2017,FUEL_PROP,"If the VPD activates while the vehicle is being operated in Electric Vehicle (EV) mode, there may be a loss of power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+18V166000,20180312,20180502,HYUNDAI,SONATA PLUG-IN HYBRID,2018,FUEL_PROP,"If the VPD activates while the vehicle is being operated in Electric Vehicle (EV) mode, there may be a loss of power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+18V166000,20180312,20180502,HYUNDAI,SONATA PLUG-IN HYBRID,2016,FUEL_PROP,"If the VPD activates while the vehicle is being operated in Electric Vehicle (EV) mode, there may be a loss of power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+18V166000,20180312,20180502,HYUNDAI,SONATA PLUG-IN HYBRID,2017,FUEL_PROP,"If the VPD activates while the vehicle is being operated in Electric Vehicle (EV) mode, there may be a loss of power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+18V257000,20180420,20180615,KIA,NIRO,2017,FUEL_PROP,An electrical short can increase the risk of a fire.,No,No,화재
+18V260000,20180424,20180618,HYUNDAI,IONIQ HYBRID,2017,FUEL_PROP,An electrical short can increase the risk of a fire.,No,No,화재
+18V363000,20180601,20180928,KIA,FORTE,2010,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,SEDONA,2011,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,OPTIMA,2011,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE,2011,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE,2012,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,SEDONA,2012,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,OPTIMA,2012,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE,2013,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,OPTIMA,2013,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,OPTIMA HYBRID,2011,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,OPTIMA HYBRID,2012,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE KOUP,2012,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE KOUP,2013,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE KOUP,2010,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V363000,20180601,20180928,KIA,FORTE KOUP,2011,AIR BAGS,"If the frontal air bags and seat belt pretensioners are disabled, there is an increased risk of injury to the vehicle occupants in the event of a vehicle crash that necessitates deployment of these safety systems.",No,No,에어백
+18V496000,20180727,20180824,GENESIS,G80,2018,AIR BAGS,"In the event of a crash, if the front passenger air bag deploys instead of being deactivated when a child or infant are in the front passenger seat, it can increase the risk of injury.",No,No,에어백
+18V656000,20180921,20181026,KIA,SORENTO,2018,STEERING,"If the steering column separates, it can cause a loss of steering ability, increasing the risk of a crash.",No,No,조향 상실
+18V666000,20180925,20181123,KIA,NIRO,2017,FUEL_PROP,"The increased electrical resistance can overheat the rear seat which is above the PRA, increasing the risk of a fire.",No,No,화재
+18V666000,20180925,20181123,KIA,NIRO,2018,FUEL_PROP,"The increased electrical resistance can overheat the rear seat which is above the PRA, increasing the risk of a fire.",No,No,화재
+18V704000,20181005,20190228,HYUNDAI,IONIQ HYBRID,2017,FUEL_PROP,"The increased electrical resistance can overheat the rear seat which is above the PRA, increasing the risk of a fire.",No,No,화재
+18V704000,20181005,20190228,HYUNDAI,IONIQ HYBRID,2018,FUEL_PROP,"The increased electrical resistance can overheat the rear seat which is above the PRA, increasing the risk of a fire.",No,No,화재
+18V715000,20181011,20181203,HYUNDAI,SANTA FE,2019,AIR BAGS,"In the event of a crash, if the air bags become damaged during deployment they may not inflate properly, increasing the risk of injury.",No,No,에어백
+18V754000,20181025,20181220,KIA,STINGER,2018,ELECTRICAL SYSTEM,"The damaged wiring harness may short circuit, increasing the risk of a fire.",No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2017,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2017,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2011,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2011,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2011,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2011,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2012,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2012,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2012,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2012,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2012,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2012,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2013,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2013,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2013,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2013,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2013,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2013,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2014,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2014,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2014,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2014,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2014,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2014,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2015,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2015,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2015,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2015,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2016,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2016,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2015,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2015,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2016,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,OPTIMA,2016,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2016,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2016,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2017,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2017,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2017,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SORENTO,2017,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2018,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V907000,20181219,20190117,KIA,SPORTAGE,2018,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2012,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2012,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2011,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2011,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2013,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2013,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2014,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SONATA,2014,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SANTA FE SPORT,2013,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SANTA FE SPORT,2013,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SANTA FE SPORT,2014,ENGINE,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+18V934000,20181228,20190301,HYUNDAI,SANTA FE SPORT,2014,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+19V063000,20190205,20190819,HYUNDAI,TUCSON,2011,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V063000,20190205,20190819,HYUNDAI,TUCSON,2012,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V063000,20190205,20190819,HYUNDAI,TUCSON,2013,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V101000,20190215,20190703,KIA,SPORTAGE,2011,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V101000,20190215,20190703,KIA,SPORTAGE,2012,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V109000,20190219,20190319,KIA,SEDONA,2015,ELECTRICAL SYSTEM,"If a child is in a child seat in the front seat, a broken ODS wiring harness will not prevent the front passenger air bag from deploying in the event of a crash, increasing the risk of injury to the child.",No,No,에어백
+19V109000,20190219,20190319,KIA,SEDONA,2016,ELECTRICAL SYSTEM,"If a child is in a child seat in the front seat, a broken ODS wiring harness will not prevent the front passenger air bag from deploying in the event of a crash, increasing the risk of injury to the child.",No,No,에어백
+19V109000,20190219,20190319,KIA,SEDONA,2017,ELECTRICAL SYSTEM,"If a child is in a child seat in the front seat, a broken ODS wiring harness will not prevent the front passenger air bag from deploying in the event of a crash, increasing the risk of injury to the child.",No,No,에어백
+19V109000,20190219,20190319,KIA,SEDONA,2018,ELECTRICAL SYSTEM,"If a child is in a child seat in the front seat, a broken ODS wiring harness will not prevent the front passenger air bag from deploying in the event of a crash, increasing the risk of injury to the child.",No,No,에어백
+19V120000,20190222,20190417,KIA,SOUL,2016,ENGINE,"Piston damage may result in an engine stall, increasing the risk of a crash.  A broken connecting rod may puncture the engine block allowing engine oil to escape.  The leaking oil may contact the exhaust, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V120000,20190222,20190417,KIA,SOUL,2015,ENGINE,"Piston damage may result in an engine stall, increasing the risk of a crash.  A broken connecting rod may puncture the engine block allowing engine oil to escape.  The leaking oil may contact the exhaust, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V120000,20190222,20190417,KIA,SOUL,2012,ENGINE,"Piston damage may result in an engine stall, increasing the risk of a crash.  A broken connecting rod may puncture the engine block allowing engine oil to escape.  The leaking oil may contact the exhaust, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V120000,20190222,20190417,KIA,SOUL,2013,ENGINE,"Piston damage may result in an engine stall, increasing the risk of a crash.  A broken connecting rod may puncture the engine block allowing engine oil to escape.  The leaking oil may contact the exhaust, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V120000,20190222,20190417,KIA,SOUL,2014,ENGINE,"Piston damage may result in an engine stall, increasing the risk of a crash.  A broken connecting rod may puncture the engine block allowing engine oil to escape.  The leaking oil may contact the exhaust, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V204000,20190314,20190514,HYUNDAI,VELOSTER,2013,ENGINE,"Engine damage can increase the risk of a fire or cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V204000,20190314,20190514,HYUNDAI,VELOSTER,2013,ELECTRICAL SYSTEM,"Engine damage can increase the risk of a fire or cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+19V538000,20190719,20191003,GENESIS,G90,2017,ENGINE,Oil leaking onto the exhaust manifold increases the risk of a fire. ,No,No,화재
+19V538000,20190719,20191003,GENESIS,G80,2018,ENGINE,Oil leaking onto the exhaust manifold increases the risk of a fire. ,No,No,화재
+19V538000,20190719,20191003,GENESIS,G90,2018,ENGINE,Oil leaking onto the exhaust manifold increases the risk of a fire. ,No,No,화재
+19V721000,20191009,20191120,HYUNDAI,ELANTRA,2020,SUSPENSION,"A detached ball joint can cause a loss of vehicle control, increasing the risk of a crash.",No,No,조향 상실
+19V802000,20191107,20191220,HYUNDAI,PALISADE,2020,AIR BAGS,"Damaged side curtain air bags may not inflate properly in the event of a crash, increasing the risk of injury.",No,No,에어백
+20V061000,20200204,20200402,HYUNDAI,SANTA FE,2007,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ENTOURAGE,2007,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA,2007,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA,2008,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ENTOURAGE,2008,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA,2009,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA TOURING,2009,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA,2010,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA TOURING,2010,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V061000,20200204,20200402,HYUNDAI,ELANTRA TOURING,2011,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the car is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2007,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SORENTO,2008,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2007,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SORENTO,2007,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SORENTO,2007,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2006,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2006,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2008,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2008,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SORENTO,2008,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2009,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2009,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SORENTO,2009,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SORENTO,2009,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2010,ELECTRICAL SYSTEM,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V088000,20200214,20200605,KIA,SEDONA,2010,BRAKES,"An electrical short within the ABS Module may cause an engine compartment fire, even when the vehicle is turned off, increasing the risk of an injury.",No,No,화재
+20V100000,20200221,20200612,KIA,OPTIMA,2013,FUEL_PROP,"If the fuel hose cracks, a fuel leak can occur, increasing the risk of a fire.",No,No,화재
+20V100000,20200221,20200612,KIA,OPTIMA,2014,FUEL_PROP,"If the fuel hose cracks, a fuel leak can occur, increasing the risk of a fire.",No,No,화재
+20V101000,20200221,20200616,KIA,SEDONA,2011,FUEL_PROP,A fuel leak increases the risk of fire.   ,No,No,화재
+20V101000,20200221,20200616,KIA,SEDONA,2012,FUEL_PROP,A fuel leak increases the risk of fire.   ,No,No,화재
+20V121000,20200228,20200810,HYUNDAI,SONATA,2013,FUEL_PROP,"If the fuel line cracks, a fuel leak can occur, increasing the risk of a fire.",No,No,화재
+20V121000,20200228,20200810,HYUNDAI,SONATA,2014,FUEL_PROP,"If the fuel line cracks, a fuel leak can occur, increasing the risk of a fire.",No,No,화재
+20V122000,20200228,20200422,HYUNDAI,SONATA,2020,EQUIPMENT,"The incorrect tire information may mislead the vehicle owner to install the wrong tire size, potentially affecting vehicle handling,  increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V248000,20200504,20200622,HYUNDAI,GENESIS COUPE,2016,AIR BAGS,A detached driver's air bag increases the risk of injury in the event of a crash. ,No,No,에어백
+20V393000,20200702,20200928,HYUNDAI,SONATA HYBRID,2012,EQUIPMENT,An overheated accessory outlet increases the risk of fire.,No,No,화재
+20V393000,20200702,20200928,HYUNDAI,SONATA HYBRID,2011,EQUIPMENT,An overheated accessory outlet increases the risk of fire.,No,No,화재
+20V393000,20200702,20200928,HYUNDAI,ELANTRA,2011,EQUIPMENT,An overheated accessory outlet increases the risk of fire.,No,No,화재
+20V393000,20200702,20200928,HYUNDAI,ACCENT,2012,EQUIPMENT,An overheated accessory outlet increases the risk of fire.,No,No,화재
+20V393000,20200702,20200928,HYUNDAI,ELANTRA,2012,EQUIPMENT,An overheated accessory outlet increases the risk of fire.,No,No,화재
+20V393000,20200702,20200928,HYUNDAI,VELOSTER,2012,EQUIPMENT,An overheated accessory outlet increases the risk of fire.,No,No,화재
+20V399000,20200708,20200814,KIA,SEDONA,2020,ELECTRICAL SYSTEM,"If the alternator B+ terminal nut loosens, electrical arcing may result, increasing the risk of a fire.",No,No,화재
+20V422000,20200722,20200828,KIA,STINGER,2020,STEERING,A loss of steering control can increase the risk of a crash.,No,No,조향 상실
+20V447000,20200731,20200925,HYUNDAI,GENESIS G70,2020,STEERING,A loss of steering control can increase the risk of a crash.,No,No,조향 상실
+20V459000,20200805,20200902,KIA,FORTE,2019,POWER TRAIN,"A broken driveshaft can result in a sudden loss of drive power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V518000,20200827,20201130,KIA,STINGER,2018,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V518000,20200827,20201130,KIA,STINGER,2019,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V518000,20200827,20201130,KIA,STINGER,2020,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V518000,20200827,20201130,KIA,STINGER,2021,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V519000,20200827,20201020,KIA,OPTIMA,2013,BRAKES,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V519000,20200827,20201020,KIA,SORENTO,2014,BRAKES,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V519000,20200827,20201020,KIA,OPTIMA,2014,BRAKES,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V519000,20200827,20201020,KIA,SORENTO,2015,BRAKES,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V519000,20200827,20201020,KIA,OPTIMA,2015,BRAKES,"If the HECU short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V520000,20200827,20201222,HYUNDAI,SANTA FE SPORT,2013,BRAKES,"If the ABS module short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V520000,20200827,20201222,HYUNDAI,SANTA FE SPORT,2014,BRAKES,"If the ABS module short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V520000,20200827,20201222,HYUNDAI,SANTA FE SPORT,2015,BRAKES,"If the ABS module short circuits, there is an increased risk of an engine compartment fire.",No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V543000,20200904,20201102,HYUNDAI,TUCSON,2018,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V543000,20200904,20201102,HYUNDAI,TUCSON,2019,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V543000,20200904,20201102,HYUNDAI,TUCSON,2020,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V543000,20200904,20201102,HYUNDAI,TUCSON,2021,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V543000,20200904,20201102,HYUNDAI,TUCSON,2016,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V543000,20200904,20201102,HYUNDAI,TUCSON,2017,BRAKES,An engine compartment fire can increase the risk of injury or crash.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V560000,20200916,20201029,KIA,STINGER,2020,FUEL_PROP,"Insufficient fuel supply to the engine can result in a loss of drive power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V560000,20200916,20201029,KIA,STINGER,2021,FUEL_PROP,"Insufficient fuel supply to the engine can result in a loss of drive power, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V569000,20200921,20201110,GENESIS,G70,2021,FUEL_PROP,"Insufficient fuel supply can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V630000,20201013,20201113,HYUNDAI,KONA ELECTRIC,2019,ELECTRICAL SYSTEM,An electrical short in the Li-ion battery increases the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V630000,20201013,20201113,HYUNDAI,KONA ELECTRIC,2020,ELECTRICAL SYSTEM,An electrical short in the Li-ion battery increases the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+20V705000,20201113,20210907,HYUNDAI,VERACRUZ,2007,ENGINE,"An inoperative charging system can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V705000,20201113,20210907,HYUNDAI,VERACRUZ,2008,ENGINE,"An inoperative charging system can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V705000,20201113,20210907,HYUNDAI,VERACRUZ,2009,ENGINE,"An inoperative charging system can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V705000,20201113,20210907,HYUNDAI,VERACRUZ,2010,ENGINE,"An inoperative charging system can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V705000,20201113,20210907,HYUNDAI,VERACRUZ,2011,ENGINE,"An inoperative charging system can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V705000,20201113,20210907,HYUNDAI,VERACRUZ,2012,ENGINE,"An inoperative charging system can result in an engine stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+20V746000,20201201,20210331,HYUNDAI,SONATA HYBRID,2012,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V746000,20201201,20210331,HYUNDAI,SONATA HYBRID,2011,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V746000,20201201,20210331,HYUNDAI,SONATA HYBRID,2013,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V746000,20201201,20210331,HYUNDAI,SONATA HYBRID,2016,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V746000,20201201,20210331,HYUNDAI,SANTA FE,2012,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V746000,20201201,20210331,HYUNDAI,VELOSTER,2015,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V746000,20201201,20210331,HYUNDAI,VELOSTER,2016,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+20V748000,20201201,20210125,HYUNDAI,KONA ELECTRIC,2019,BRAKES,"Reduced braking power could lengthen the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+20V748000,20201201,20210125,HYUNDAI,KONA ELECTRIC,2020,BRAKES,"Reduced braking power could lengthen the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+20V748000,20201201,20210125,HYUNDAI,KONA ELECTRIC,2021,BRAKES,"Reduced braking power could lengthen the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+20V748000,20201201,20210125,HYUNDAI,NEXO,2019,BRAKES,"Reduced braking power could lengthen the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+20V748000,20201201,20210125,HYUNDAI,NEXO,2020,BRAKES,"Reduced braking power could lengthen the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+20V750000,20201202,20210125,KIA,FORTE KOUP,2015,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,SOUL,2015,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE KOUP,2014,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE,2015,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,SORENTO,2012,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,SPORTAGE,2012,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE,2012,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,SORENTO,2013,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE,2013,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,OPTIMA HYBRID,2011,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,OPTIMA HYBRID,2012,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE,2014,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,SOUL,2014,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,OPTIMA HYBRID,2013,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE KOUP,2012,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+20V750000,20201202,20210125,KIA,FORTE KOUP,2013,ENGINE,An engine compartment fire increases the risk of injury.,No,No,화재
+21V127000,20210301,20210617,HYUNDAI,KONA ELECTRIC,2019,ELECTRICAL SYSTEM,An electrical short in the Li-ion battery increases the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V127000,20210301,20210617,HYUNDAI,KONA ELECTRIC,2020,ELECTRICAL SYSTEM,An electrical short in the Li-ion battery increases the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V127000,20210301,20210617,HYUNDAI,IONIQ ELECTRIC,2020,ELECTRICAL SYSTEM,An electrical short in the Li-ion battery increases the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,SPORTAGE,2017,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,CADENZA,2017,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,SPORTAGE,2018,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,CADENZA,2018,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,SPORTAGE,2019,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,CADENZA,2019,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,SPORTAGE,2020,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V137000,20210304,20210430,KIA,SPORTAGE,2021,BRAKES,An engine compartment fire can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V160000,20210310,20210706,GENESIS,G80,2020,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V160000,20210310,20210706,GENESIS,G80,2019,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V160000,20210310,20210706,GENESIS,G80,2018,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V160000,20210310,20210706,GENESIS,G80,2017,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V160000,20210310,20210706,HYUNDAI,GENESIS,2016,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V160000,20210310,20210706,HYUNDAI,GENESIS,2015,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V161000,20210310,20210706,GENESIS,G70,2021,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V161000,20210310,20210706,GENESIS,G70,2020,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V161000,20210310,20210706,GENESIS,G70,2019,BRAKES,An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V164000,20210311,20210318,KIA,K5,2021,AIR BAGS,"In the event of a crash, deployment of the front passenger air bag, with a child in that seat, can increase the risk of injury to the child.",No,No,에어백
+21V164000,20210311,20210318,KIA,FORTE,2021,AIR BAGS,"In the event of a crash, deployment of the front passenger air bag, with a child in that seat, can increase the risk of injury to the child.",No,No,에어백
+21V164000,20210311,20210318,KIA,TELLURIDE,2021,AIR BAGS,"In the event of a crash, deployment of the front passenger air bag, with a child in that seat, can increase the risk of injury to the child.",No,No,에어백
+21V185000,20210317,20210512,HYUNDAI,SANTA FE,2021,AIR BAGS,"In the event of a crash, deployment of the front passenger air bag, with a child in that seat, can increase the risk of injury to the child.",No,No,에어백
+21V208000,20210324,20210521,GENESIS,GV80,2021,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+21V208000,20210324,20210521,GENESIS,G80,2021,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+21V259000,20210413,20210611,KIA,SELTOS,2021,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V259000,20210413,20210611,KIA,SOUL,2021,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V259000,20210413,20210611,KIA,SOUL,2020,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V260000,20210413,20210816,KIA,FORTE,2017,ENGINE,"A damaged engine may stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+21V260000,20210413,20210816,KIA,FORTE,2018,ENGINE,"A damaged engine may stall, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+21V277000,20210421,20210430,KIA,CARNIVAL,2022,FUEL_PROP,"A damaged fuel rail tube may leak fuel, increasing the risk of a fire.",No,No,화재
+21V301000,20210428,20210824,HYUNDAI,KONA,2020,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,KONA,2021,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,KONA,2019,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,VELOSTER,2019,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,ELANTRA,2019,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,ELANTRA,2020,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,VELOSTER,2020,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V301000,20210428,20210824,HYUNDAI,VELOSTER,2021,ENGINE,"A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V303000,20210428,20210825,HYUNDAI,SANTA FE SPORT,2015,BRAKES,An electrical short in the ABS module can increase the risk of an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V303000,20210428,20210825,HYUNDAI,SANTA FE SPORT,2014,BRAKES,An electrical short in the ABS module can increase the risk of an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V303000,20210428,20210825,HYUNDAI,SANTA FE SPORT,2013,BRAKES,An electrical short in the ABS module can increase the risk of an engine compartment fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V308000,20210503,20210503,HYUNDAI,SANTA FE,2021,FUEL_PROP,"An insufficiently tightened fuel pipe may leak fuel, increasing the risk of a fire.",No,No,화재
+21V331000,20210510,20210702,KIA,OPTIMA,2015,BRAKES,An electrical short in the HECU increases the risk of a fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V331000,20210510,20210702,KIA,SORENTO,2015,BRAKES,An electrical short in the HECU increases the risk of a fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V331000,20210510,20210702,KIA,OPTIMA,2014,BRAKES,An electrical short in the HECU increases the risk of a fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V331000,20210510,20210702,KIA,SORENTO,2014,BRAKES,An electrical short in the HECU increases the risk of a fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V331000,20210510,20210702,KIA,OPTIMA,2013,BRAKES,An electrical short in the HECU increases the risk of a fire while parked or driving.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+21V519000,20210708,20210721,KIA,K5,2021,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V519000,20210708,20210721,KIA,SORENTO,2021,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V519000,20210708,20210721,KIA,K5,2022,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V524000,20210709,20210903,HYUNDAI,SONATA,2021,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V524000,20210709,20210903,HYUNDAI,SANTA FE,2022,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V524000,20210709,20210903,HYUNDAI,SONATA,2022,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V524000,20210709,20210903,HYUNDAI,SANTA FE,2021,FUEL_PROP,A fuel leak increases the risk of a fire.,No,No,화재
+21V727000,20210917,20220115,HYUNDAI,SONATA HYBRID,2017,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V727000,20210917,20220115,HYUNDAI,TUCSON,2017,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V840000,20211027,20211224,HYUNDAI,PALISADE,2021,BRAKES,"Reduced braking performance can extend the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+21V844000,20211029,20211129,KIA,OPTIMA HYBRID,2017,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash. ",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V844000,20211029,20211129,KIA,OPTIMA HYBRID,2018,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash. ",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V844000,20211029,20211129,KIA,OPTIMA PHEV,2017,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash. ",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V844000,20211029,20211129,KIA,OPTIMA PHEV,2018,ENGINE,"A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash. ",No,No,"화재, 시동 꺼짐 · 동력 상실"
+21V862000,20211105,20211210,KIA,STINGER,2020,ELECTRICAL SYSTEM,"An inaccurate fuel gauge may result in the vehicle unexpectedly running out of fuel and stalling, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+21V862000,20211105,20211210,KIA,STINGER,2021,ELECTRICAL SYSTEM,"An inaccurate fuel gauge may result in the vehicle unexpectedly running out of fuel and stalling, increasing the risk of a crash.",No,No,시동 꺼짐 · 동력 상실
+21V936000,20211201,20220111,KIA,RIO,2021,BRAKES,"Reduced braking performance can cause longer brake pedal travel or extend the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+21V936000,20211201,20220111,KIA,RIO,2020,BRAKES,"Reduced braking performance can cause longer brake pedal travel or extend the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+21V937000,20211202,20220126,HYUNDAI,ACCENT,2021,BRAKES,"Reduced braking performance can cause longer brake pedal travel or extend the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+21V944000,20211207,20220202,HYUNDAI,IONIQ ELECTRIC,2017,ELECTRICAL SYSTEM,Unexpected acceleration following gas pedal release can increase the risk of a crash.,No,No,의도치 않은 움직임
+21V944000,20211207,20220202,HYUNDAI,IONIQ ELECTRIC,2018,ELECTRICAL SYSTEM,Unexpected acceleration following gas pedal release can increase the risk of a crash.,No,No,의도치 않은 움직임
+21V944000,20211207,20220202,HYUNDAI,IONIQ ELECTRIC,2019,ELECTRICAL SYSTEM,Unexpected acceleration following gas pedal release can increase the risk of a crash.,No,No,의도치 않은 움직임
+22V031000,20220125,20220321,KIA,FORTE KOUP,2017,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SOUL EV,2019,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SOUL EV,2018,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SEDONA,2019,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SOUL,2019,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SEDONA,2018,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SOUL,2018,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,FORTE,2018,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SOUL EV,2017,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SEDONA,2017,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,SOUL,2017,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V031000,20220125,20220321,KIA,FORTE,2017,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V051000,20220202,20220426,KIA,SPORTAGE,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V051000,20220202,20220426,KIA,SPORTAGE,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V051000,20220202,20220426,KIA,K900,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V051000,20220202,20220426,KIA,SPORTAGE,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V051000,20220202,20220426,KIA,K900,2017,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V051000,20220202,20220426,KIA,K900,2018,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,TUCSON,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,SANTA FE,2017,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,SANTA FE SPORT,2017,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,SANTA FE,2018,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,SANTA FE SPORT,2018,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,SANTA FE XL,2019,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,SANTA FE,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V056000,20220203,20220531,HYUNDAI,TUCSON,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V093000,20220217,20220802,KIA,OPTIMA,2014,FUEL_PROP,A fuel leak can increase the risk of a fire.,No,No,화재
+22V093000,20220217,20220802,KIA,OPTIMA,2013,FUEL_PROP,A fuel leak can increase the risk of a fire.,No,No,화재
+22V096000,20220218,20220404,KIA,SOUL,2014,AIR BAGS,Front air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+22V197000,20220328,20220526,HYUNDAI,SANTA CRUZ,2022,ENGINE,"An oil leak in the presence of an ignition source such as hot engine or exhaust components, can increase the risk of a fire.",No,No,화재
+22V197000,20220328,20220526,HYUNDAI,SANTA FE,2022,ENGINE,"An oil leak in the presence of an ignition source such as hot engine or exhaust components, can increase the risk of a fire.",No,No,화재
+22V202000,20220329,20220422,KIA,SORENTO,2022,ENGINE,"An oil leak in the presence of an ignition source such as hot engine or exhaust components, can increase the risk of a fire.",No,No,화재
+22V228000,20220407,20220921,HYUNDAI,NEXO,2019,FUEL_PROP,A hydrogen leak in the presence of an ignition source can increase the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V258000,20220414,20220812,HYUNDAI,NEXO,2021,FUEL_PROP,A hydrogen gas leak can increase the risk of a fire while parked or driving. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V258000,20220414,20220812,HYUNDAI,NEXO,2021,ELECTRICAL SYSTEM,A hydrogen gas leak can increase the risk of a fire while parked or driving. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V258000,20220414,20220812,HYUNDAI,NEXO,2020,ELECTRICAL SYSTEM,A hydrogen gas leak can increase the risk of a fire while parked or driving. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V258000,20220414,20220812,HYUNDAI,NEXO,2020,FUEL_PROP,A hydrogen gas leak can increase the risk of a fire while parked or driving. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V258000,20220414,20220812,HYUNDAI,NEXO,2019,ELECTRICAL SYSTEM,A hydrogen gas leak can increase the risk of a fire while parked or driving. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V258000,20220414,20220812,HYUNDAI,NEXO,2019,FUEL_PROP,A hydrogen gas leak can increase the risk of a fire while parked or driving. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V304000,20220505,20220527,KIA,FORTE,2022,STEERING,Loss of steering control can increase the risk of a crash.,No,No,조향 상실
+22V304000,20220505,20220527,KIA,RIO,2022,STEERING,Loss of steering control can increase the risk of a crash.,No,No,조향 상실
+22V304000,20220505,20220527,KIA,RIO,2021,STEERING,Loss of steering control can increase the risk of a crash.,No,No,조향 상실
+22V304000,20220505,20220527,KIA,FORTE,2021,STEERING,Loss of steering control can increase the risk of a crash.,No,No,조향 상실
+22V311000,20220506,20220705,HYUNDAI,ACCENT,2022,STEERING,Loss of steering control can increase the risk of a crash.,No,No,조향 상실
+22V311000,20220506,20220705,HYUNDAI,ACCENT,2021,STEERING,Loss of steering control can increase the risk of a crash.,No,No,조향 상실
+22V312000,20220506,20221010,HYUNDAI,SONATA,2014,FUEL_PROP,"A cracked fuel hose may leak fuel, which can increase the risk of a fire.",No,No,화재
+22V312000,20220506,20221010,HYUNDAI,SONATA,2013,FUEL_PROP,"A cracked fuel hose may leak fuel, which can increase the risk of a fire.",No,No,화재
+22V322000,20220511,20220525,KIA,EV6,2022,BRAKES,Vehicle rollaway can increase the risk of a crash or injury.,No,No,의도치 않은 움직임
+22V324000,20220511,20220714,HYUNDAI,IONIQ 5,2022,BRAKES,Vehicle rollaway can increase the risk of a crash or injury.,No,No,의도치 않은 움직임
+22V459000,20220628,20220823,HYUNDAI,IONIQ HYBRID,2018,FUEL_PROP,An overheated PRA increases the risk of a fire.,No,No,화재
+22V459000,20220628,20220823,HYUNDAI,IONIQ HYBRID,2017,FUEL_PROP,An overheated PRA increases the risk of a fire.,No,No,화재
+22V459000,20220628,20220823,HYUNDAI,IONIQ PLUG-IN HYBRID,2018,FUEL_PROP,An overheated PRA increases the risk of a fire.,No,No,화재
+22V459000,20220628,20220823,HYUNDAI,IONIQ PLUG-IN HYBRID,2017,FUEL_PROP,An overheated PRA increases the risk of a fire.,No,No,화재
+22V612000,20220810,20221007,KIA,SEDONA,2016,POWER TRAIN,A vehicle rollaway increases the risk of a crash and injury.,No,No,의도치 않은 움직임
+22V612000,20220810,20221007,KIA,SORENTO,2016,POWER TRAIN,A vehicle rollaway increases the risk of a crash and injury.,No,No,의도치 않은 움직임
+22V626000,20220815,20230412,KIA,TELLURIDE,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V626000,20220815,20230412,KIA,TELLURIDE,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V626000,20220815,20230412,KIA,TELLURIDE,2020,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V632000,20220818,20221014,HYUNDAI,ELANTRA N,2022,AIR BAGS,"A detached air bag cover emblem may strike a vehicle occupant, which can increase the risk of injury. ",No,No,에어백
+22V632000,20220818,20221014,HYUNDAI,ELANTRA,2022,AIR BAGS,"A detached air bag cover emblem may strike a vehicle occupant, which can increase the risk of injury. ",No,No,에어백
+22V632000,20220818,20221014,HYUNDAI,ELANTRA,2023,AIR BAGS,"A detached air bag cover emblem may strike a vehicle occupant, which can increase the risk of injury. ",No,No,에어백
+22V633000,20220818,20221013,HYUNDAI,PALISADE,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V633000,20220818,20221013,HYUNDAI,PALISADE,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V633000,20220818,20221013,HYUNDAI,PALISADE,2020,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V651000,20220829,20220923,KIA,SPORTAGE,2023,ELECTRICAL SYSTEM,"An engine stall increases the risk of a crash, and an electrical surge increases the risk of a fire. ",No,No,"화재, 시동 꺼짐 · 동력 상실"
+22V703000,20220919,20230727,KIA,SORENTO,2016,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SPORTAGE,2017,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO,2017,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO,2018,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SPORTAGE,2018,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO,2019,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SPORTAGE,2019,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SPORTAGE,2020,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO,2020,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SPORTAGE,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO HYBRID,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SPORTAGE,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO HYBRID,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO HYBRID,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO PHEV,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V703000,20220919,20230727,KIA,SORENTO PHEV,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V746000,20221006,20230110,HYUNDAI,KONA N,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,VELOSTER N,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,VELOSTER N,2021,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,ELANTRA N,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,SANTA CRUZ,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,SANTA FE,2021,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,SANTA FE,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,SONATA,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V746000,20221006,20230110,HYUNDAI,SONATA,2021,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V760000,20221011,20221209,KIA,K5,2021,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V760000,20221011,20221209,KIA,SORENTO,2021,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V760000,20221011,20221209,KIA,K5,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V760000,20221011,20221209,KIA,SORENTO,2022,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V760000,20221011,20221209,KIA,K5,2023,POWER TRAIN,Loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+22V800000,20221024,20221222,KIA,SPORTAGE,2008,BRAKES,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V800000,20221024,20221222,KIA,SPORTAGE,2009,BRAKES,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V810000,20221027,20221116,HYUNDAI,SANTA FE SPORT,2018,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+22V836000,20221111,20230109,KIA,NIRO,2017,FUEL_PROP,Overheated rear seats increase the risk of a fire.,No,No,화재
+22V836000,20221111,20230109,KIA,NIRO,2018,FUEL_PROP,Overheated rear seats increase the risk of a fire.,No,No,화재
+22V878000,20221128,20221228,KIA,SPORTAGE,2023,AIR BAGS,"A twisted air bag can deploy improperly, increasing the risk of injury. ",No,No,에어백
+22V899000,20221206,20230309,KIA,NIRO EV,2020,ELECTRICAL SYSTEM,"Coolant contacting the EPCU circuit board may cause a loss of drive power, increasing the risk of a crash. ",No,No,시동 꺼짐 · 동력 상실
+22V906000,20221208,20230112,KIA,FORTE,2023,STEERING,A loss of steering control increases the risk of a crash.,No,No,조향 상실
+22V941000,20221216,20230322,HYUNDAI,KONA ELECTRIC,2021,ELECTRICAL SYSTEM,"Coolant contacting the EPCU circuit board may cause a loss of drive power, increasing the risk of a crash. ",No,No,시동 꺼짐 · 동력 상실
+23V027000,20230125,20230322,KIA,SORENTO PHEV,2022,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+23V028000,20230125,20230320,HYUNDAI,SANTA FE PLUG-IN HYBRID,2022,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+23V035000,20230129,20230228,KIA,TELLURIDE,2023,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+23V132000,20230228,20230728,HYUNDAI,VELOSTER,2013,ELECTRICAL SYSTEM,An electrical short circuit increases the risk of a fire.,No,No,화재
+23V132000,20230228,20230728,HYUNDAI,VELOSTER,2012,ELECTRICAL SYSTEM,An electrical short circuit increases the risk of a fire.,No,No,화재
+23V132000,20230228,20230728,HYUNDAI,VELOSTER,2014,ELECTRICAL SYSTEM,An electrical short circuit increases the risk of a fire.,No,No,화재
+23V149000,20230307,20230407,KIA,K5,2023,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+23V149000,20230307,20230407,KIA,K5,2022,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+23V149000,20230307,20230407,KIA,K5,2021,AIR BAGS,Air bags that do not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+23V179000,20230317,20230516,KIA,CARNIVAL,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V179000,20230317,20230516,KIA,CARNIVAL,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE PLUG-IN HYBRID,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE HYBRID,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA CRUZ,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE PLUG-IN HYBRID,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA CRUZ,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE HYBRID,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE,2020,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE,2019,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE,2022,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE,2021,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V181000,20230317,20230516,HYUNDAI,SANTA FE HYBRID,2023,TRAILER HITCHES,A fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V218000,20230329,20230818,KIA,SOUL EV,2019,ELECTRICAL SYSTEM,A battery electrical short-circuit increases the risk of a fire.,No,No,화재
+23V218000,20230329,20230818,KIA,SOUL EV,2018,ELECTRICAL SYSTEM,A battery electrical short-circuit increases the risk of a fire.,No,No,화재
+23V218000,20230329,20230818,KIA,SOUL EV,2017,ELECTRICAL SYSTEM,A battery electrical short-circuit increases the risk of a fire.,No,No,화재
+23V218000,20230329,20230818,KIA,SOUL EV,2016,ELECTRICAL SYSTEM,A battery electrical short-circuit increases the risk of a fire.,No,No,화재
+23V218000,20230329,20230818,KIA,SOUL EV,2015,ELECTRICAL SYSTEM,A battery electrical short-circuit increases the risk of a fire.,No,No,화재
+23V300000,20230426,20230623,GENESIS,GV60,2023,POWER TRAIN,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+23V410000,20230607,20230721,KIA,SPORTAGE,2023,BRAKES,"A loss of power brake assist can extend the distance required to stop, increasing the risk of a crash. ",No,No,시동 꺼짐 · 동력 상실
+23V415000,20230608,20230714,HYUNDAI,PALISADE,2023,BRAKES,"A loss of power brake assist can extend the distance required to stop, increasing the risk of a crash. ",No,No,시동 꺼짐 · 동력 상실
+23V526000,20230727,20230907,HYUNDAI,KONA,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V526000,20230727,20230907,HYUNDAI,ELANTRA,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V526000,20230727,20230907,HYUNDAI,TUCSON,2024,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V526000,20230727,20230907,HYUNDAI,TUCSON,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V526000,20230727,20230907,HYUNDAI,SONATA,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V526000,20230727,20230907,HYUNDAI,PALISADE,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V526000,20230727,20230907,HYUNDAI,PALISADE,2024,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V531000,20230731,20230928,KIA,SPORTAGE,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V531000,20230731,20230928,KIA,SELTOS,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V531000,20230731,20230928,KIA,SOUL,2023,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V531000,20230731,20230928,KIA,SELTOS,2024,POWER TRAIN,An electric oil pump assembly that overheats increases the risk of a vehicle fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V534000,20230731,20231229,KIA,NIRO PHEV,2022,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO PHEV,2019,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO PHEV,2018,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO,2017,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO PHEV,2020,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO PHEV,2021,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO,2018,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO,2019,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO,2020,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO,2021,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V534000,20230731,20231229,KIA,NIRO,2022,POWER TRAIN,A fire increases the risk of injury. ,No,No,화재
+23V579000,20230815,20231010,KIA,SORENTO,2023,EQUIPMENT,"A detached air bag warning label will not warn occupants about the risks of air bag deployment, increasing the risk of injury in a crash.",No,No,에어백
+23V599000,20230825,20230926,HYUNDAI,PALISADE,2024,AIR BAGS,"Deactivated front passenger air bags will not deploy as intended, increasing the risk of injury during a crash.",No,No,에어백
+23V630000,20230911,20231108,GENESIS,G80,2021,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+23V630000,20230911,20231108,GENESIS,G80,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+23V630000,20230911,20231108,GENESIS,GV80,2021,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+23V630000,20230911,20231108,GENESIS,GV70,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+23V630000,20230911,20231108,GENESIS,GV80,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+23V634000,20230913,20231218,KIA,STINGER,2020,FUEL_PROP,A loss of drive power can increase the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+23V634000,20230913,20231218,KIA,STINGER,2021,FUEL_PROP,A loss of drive power can increase the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+23V634000,20230913,20231218,KIA,STINGER,2018,FUEL_PROP,A loss of drive power can increase the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+23V634000,20230913,20231218,KIA,STINGER,2019,FUEL_PROP,A loss of drive power can increase the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+23V649000,20230922,20230927,KIA,FORTE,2023,SUSPENSION,"Front lower control arm failure can cause a sudden loss of steering control, increasing the risk of a crash.   ",Yes,No,"조향 상실, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,AZERA,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SANTA FE,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,GENESIS COUPE,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,EQUUS,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ACCENT,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SANTA FE,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,AZERA,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SANTA FE SPORT,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ACCENT,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VELOSTER,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,TUCSON,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,GENESIS COUPE,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VERACRUZ,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,AZERA,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VELOSTER,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,GENESIS COUPE,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ACCENT,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,TUCSON,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VERACRUZ,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,GENESIS COUPE,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,TUCSON,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SONATA HYBRID,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SONATA HYBRID,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SONATA HYBRID,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SONATA HYBRID,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VERACRUZ,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SONATA HYBRID,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,TUCSON,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA COUPE,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA COUPE,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA COUPE,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,AZERA,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ACCENT,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,SANTA FE,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,GENESIS COUPE,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,EQUUS,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VELOSTER,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,VELOSTER,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,ELANTRA,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V651000,20230922,20240410,HYUNDAI,TUCSON FUEL CELL,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SORENTO,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RIO,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA HYBRID,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SOUL,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA HYBRID,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SPORTAGE,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SORENTO,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,CADENZA,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA HYBRID,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RIO,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,CADENZA,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RIO,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,K900,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,CADENZA,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,K900,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RIO,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RONDO,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RONDO,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE KOUP,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SPORTAGE,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE KOUP,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE KOUP,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE KOUP,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,K900,2017,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RIO,2017,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SPORTAGE,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SORENTO,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SPORTAGE,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SOUL,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SORENTO,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,SOUL,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,RIO,2012,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,K900,2018,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2011,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2014,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,OPTIMA,2013,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2015,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2016,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2017,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2018,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,BORREGO,2019,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V652000,20230925,20240329,KIA,FORTE,2010,BRAKES,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+23V877000,20231221,20240209,KIA,SORENTO,2011,ENGINE,A fire increases the risk of injury. ,No,No,화재
+23V830000,20231222,20240131,KIA,SOUL,2023,AIR BAGS,An air bag that deploys unexpectedly can increase the risk of injury or crash.,No,No,에어백
+23V830000,20231222,20240131,KIA,SELTOS,2024,AIR BAGS,An air bag that deploys unexpectedly can increase the risk of injury or crash.,No,No,에어백
+23V901000,20231226,20240222,HYUNDAI,KONA,2024,ELECTRICAL SYSTEM,A short circuit increases the risk of an engine compartment fire. ,No,No,화재
+24V057000,20240131,20240328,KIA,EV6,2023,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V057000,20240131,20240328,KIA,NIRO EV,2023,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V057000,20240131,20240328,KIA,NIRO EV,2024,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V065000,20240201,20240329,HYUNDAI,IONIQ 6,2023,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V065000,20240201,20240329,HYUNDAI,IONIQ 5,2023,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V065000,20240201,20240329,GENESIS,GV60,2023,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V077000,20240207,20240405,KIA,TELLURIDE,2024,ENGINE,A loss of drive power increases the risk of a crash.  A hole in the engine block increases the risk of a fire.,No,No,"화재, 시동 꺼짐 · 동력 상실"
+24V106000,20240213,20240801,HYUNDAI,PALISADE,2024,ENGINE,A loss of drive power increases the risk of a crash.  A hole in the engine block increases the risk of a fire.,No,No,"화재, 시동 꺼짐 · 동력 상실"
+24V107000,20240213,20240715,HYUNDAI,GENESIS,2015,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,HYUNDAI,GENESIS,2016,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G80,2017,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G90,2017,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G80,2018,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G90,2018,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G70,2019,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G80,2019,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V107000,20240213,20240715,GENESIS,G90,2019,ELECTRICAL SYSTEM,An engine compartment fire while parked or driving can increase the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V169000,20240301,20240426,KIA,STINGER,2018,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,K900,2019,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,STINGER,2019,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,STINGER,2020,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,K900,2020,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,STINGER,2021,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,STINGER,2022,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V169000,20240301,20240426,KIA,STINGER,2023,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire while driving.,No,No,화재
+24V191000,20240308,20240503,GENESIS,G70,2021,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G80,2020,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G90,2021,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G70,2022,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G90,2022,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G90,2017,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G80,2018,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G90,2018,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G70,2019,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G80,2019,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G90,2019,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G90,2020,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V191000,20240308,20240503,GENESIS,G70,2020,ENGINE,An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,화재
+24V200000,20240314,20240429,KIA,EV6,2022,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V200000,20240314,20240429,KIA,EV6,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V200000,20240314,20240429,KIA,EV6,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,HYUNDAI,IONIQ 6,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,HYUNDAI,IONIQ 6,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,HYUNDAI,IONIQ 5,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,GENESIS,GV70 ELECTRIFIED,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,GENESIS,GV60,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,HYUNDAI,IONIQ 5,2022,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,GENESIS,GV70 ELECTRIFIED,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,HYUNDAI,IONIQ 5,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V204000,20240315,20240422,GENESIS,GV60,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V205000,20240315,20240509,GENESIS,GV70,2024,ELECTRICAL SYSTEM,An unexpected shift from Park to Neutral can cause a vehicle roll away and increase the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V214000,20240320,20240515,KIA,TELLURIDE,2020,POWER TRAIN,A vehicle roll away increases the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V214000,20240320,20240515,KIA,TELLURIDE,2021,POWER TRAIN,A vehicle roll away increases the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V214000,20240320,20240515,KIA,TELLURIDE,2022,POWER TRAIN,A vehicle roll away increases the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V214000,20240320,20240515,KIA,TELLURIDE,2023,POWER TRAIN,A vehicle roll away increases the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V214000,20240320,20240515,KIA,TELLURIDE,2024,POWER TRAIN,A vehicle roll away increases the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V244000,20240401,20240417,KIA,FORTE,2023,SUSPENSION,"Front lower control arm failure can cause a sudden loss of steering control, increasing the risk of a crash.   ",Yes,No,"조향 상실, 운행 중지 · 실외 주차 권고"
+24V271000,20240416,20240517,KIA,EV9,2024,POWER TRAIN,A loss of drive power or differential lock up can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V271000,20240416,20240517,KIA,NIRO EV,2023,POWER TRAIN,A loss of drive power or differential lock up can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,GV70,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,GV80,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,GV80,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,G80,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,GV70,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,G80,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,G90,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V282000,20240419,20240607,GENESIS,G90,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V283000,20240419,20240617,HYUNDAI,IONIQ 6,2024,POWER TRAIN,A loss of drive power or differential lock up can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V308000,20240501,20240628,HYUNDAI,VENUE,2024,ENGINE,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V308000,20240501,20240628,HYUNDAI,ELANTRA,2024,ENGINE,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V308000,20240501,20240628,HYUNDAI,KONA,2024,ENGINE,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+24V358000,20240521,20240719,KIA,NIRO EV,2022,ELECTRICAL SYSTEM,"A loss of drive power increases the risk of a crash, and a fire increases the risk of injury. ",No,No,"화재, 시동 꺼짐 · 동력 상실"
+24V407000,20240605,20240730,KIA,TELLURIDE,2020,SEATS,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V407000,20240605,20240730,KIA,TELLURIDE,2021,SEATS,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V407000,20240605,20240730,KIA,TELLURIDE,2022,SEATS,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V407000,20240605,20240730,KIA,TELLURIDE,2023,SEATS,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V407000,20240605,20240730,KIA,TELLURIDE,2024,SEATS,A fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V528000,20240711,20240909,HYUNDAI,VELOSTER N,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,GENESIS,G70,2021,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,ELANTRA N,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,KONA N,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,GENESIS,G70,2020,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,GENESIS,G70,2019,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,KONA N,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,GENESIS,G70,2023,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,VELOSTER N,2020,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,VELOSTER N,2019,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,VELOSTER N,2021,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,GENESIS,G70,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V528000,20240711,20240909,HYUNDAI,ELANTRA N,2022,FUEL_PROP,A loss of drive power can increase the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V529000,20240711,20240826,HYUNDAI,SANTA FE,2024,POWER TRAIN,A vehicle roll away increases the risk of a crash or injury.,No,No,의도치 않은 움직임
+24V539000,20240718,20240712,HYUNDAI,XCIENT,2023,STEERING,A loss of steering control increases the risk of a crash.,No,No,조향 상실
+24V561000,20240726,20240822,HYUNDAI,SANTA FE HYBRID,2024,AIR BAGS,An air bag that deploys unintentionally can increase the risk of an injury.  An air bag that does not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+24V561000,20240726,20240822,HYUNDAI,SANTA FE HYBRID,2024,ELECTRICAL SYSTEM,An air bag that deploys unintentionally can increase the risk of an injury.  An air bag that does not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+24V561000,20240726,20240822,HYUNDAI,SANTA FE,2024,AIR BAGS,An air bag that deploys unintentionally can increase the risk of an injury.  An air bag that does not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+24V561000,20240726,20240822,HYUNDAI,SANTA FE,2024,ELECTRICAL SYSTEM,An air bag that deploys unintentionally can increase the risk of an injury.  An air bag that does not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+24V691000,20240913,20241004,HYUNDAI,TUCSON,2025,EQUIPMENT,"Without the glove box label, operators may be unaware of the increased risks that an air bag poses to an infant or child in the front seat, increasing the risk of injury to occupants.",No,No,에어백
+24V693000,20240917,20241004,KIA,EV9,2024,BRAKES,A remote smart parking assist feature that miscalculates stopping distances may increase the risk of a crash. ,No,No,제동 상실 · 저하
+24V761000,20241011,20250106,HYUNDAI,NEXO,2019,FUEL_PROP,A vehicle fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V761000,20241011,20250106,HYUNDAI,NEXO,2020,FUEL_PROP,A vehicle fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V761000,20241011,20250106,HYUNDAI,NEXO,2024,FUEL_PROP,A vehicle fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V761000,20241011,20250106,HYUNDAI,NEXO,2023,FUEL_PROP,A vehicle fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V761000,20241011,20250106,HYUNDAI,NEXO,2021,FUEL_PROP,A vehicle fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V761000,20241011,20250106,HYUNDAI,NEXO,2022,FUEL_PROP,A vehicle fire increases the risk of injury.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+24V867000,20241118,20241213,KIA,EV6,2022,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V867000,20241118,20241213,KIA,EV6,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V867000,20241118,20241213,KIA,EV6,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,GENESIS,GV70 ELECTRIFIED,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,HYUNDAI,IONIQ 5,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,GENESIS,GV60,2025,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,HYUNDAI,IONIQ 6,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,HYUNDAI,IONIQ 6,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,GENESIS,GV70 ELECTRIFIED,2025,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,HYUNDAI,IONIQ 5,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,GENESIS,GV60,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,HYUNDAI,IONIQ 6,2025,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,GENESIS,GV70 ELECTRIFIED,2023,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,GENESIS,GV60,2024,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V868000,20241118,20241220,HYUNDAI,IONIQ 5,2022,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+24V877000,20241120,20241217,HYUNDAI,SANTA CRUZ,2025,ELECTRICAL SYSTEM,"A transmission that can shift out of Park without applying the brake pedal can result in a vehicle roll away, increasing the risk of a crash. ",No,No,의도치 않은 움직임
+24V877000,20241120,20241217,HYUNDAI,TUCSON,2025,ELECTRICAL SYSTEM,"A transmission that can shift out of Park without applying the brake pedal can result in a vehicle roll away, increasing the risk of a crash. ",No,No,의도치 않은 움직임
+24V920000,20241210,20250110,KIA,SORENTO PHEV,2025,FUEL_PROP,A fuel leak in the presence of an ignition source can increase the risk of a fire.,No,No,화재
+25V024000,20250117,20250227,KIA,NIRO EV,2025,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO EV,2025,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO PHEV,2023,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO PHEV,2023,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO PHEV,2024,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO PHEV,2024,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO,2025,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO,2025,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO PHEV,2025,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO PHEV,2025,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO,2024,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO,2024,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO EV,2024,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO EV,2024,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO,2023,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO,2023,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO EV,2023,SEATS,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V024000,20250117,20250227,KIA,NIRO EV,2023,ELECTRICAL SYSTEM,Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.,No,No,에어백
+25V064000,20250206,20250312,HYUNDAI,IONIQ 5,2025,ELECTRICAL SYSTEM,A rear side air bag that does not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+25V064000,20250206,20250312,HYUNDAI,IONIQ 5,2025,AIR BAGS,A rear side air bag that does not deploy as intended can increase the risk of injury in a crash.,No,No,에어백
+25V065000,20250206,20250312,HYUNDAI,IONIQ 5,2025,BRAKES,"Reduced braking performance can increase the distance required to stop the vehicle, increasing the risk of a crash.",No,No,제동 상실 · 저하
+25V099000,20250217,20250404,KIA,SELTOS,2023,ENGINE,"Engine damage can cause a vehicle stall or fire, increasing the risk of a crash or injury.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V099000,20250217,20250404,KIA,SOUL,2023,ENGINE,"Engine damage can cause a vehicle stall or fire, increasing the risk of a crash or injury.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V099000,20250217,20250404,KIA,SELTOS,2021,ENGINE,"Engine damage can cause a vehicle stall or fire, increasing the risk of a crash or injury.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V099000,20250217,20250404,KIA,SELTOS,2022,ENGINE,"Engine damage can cause a vehicle stall or fire, increasing the risk of a crash or injury.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V099000,20250217,20250404,KIA,SOUL,2022,ENGINE,"Engine damage can cause a vehicle stall or fire, increasing the risk of a crash or injury.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V099000,20250217,20250404,KIA,SOUL,2021,ENGINE,"Engine damage can cause a vehicle stall or fire, increasing the risk of a crash or injury.",No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V115000,20250224,20250307,KIA,EV9,2025,POWER TRAIN,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+25V115000,20250224,20250307,KIA,EV9,2025,ELECTRICAL SYSTEM,A loss of drive power increases the risk of a crash. ,No,No,시동 꺼짐 · 동력 상실
+25V235000,20250410,20250425,HYUNDAI,IONIQ 5,2025,BRAKES,"Reduced braking performance and unexpected, continued acceleration increase the risk of a crash.",No,No,제동 상실 · 저하
+25V291000,20250506,20250611,HYUNDAI,PALISADE,2025,POWER TRAIN,A fire while parked or driving can increase the risk of injury. ,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+25V482000,20250723,20250825,HYUNDAI,IONIQ 5,2025,ELECTRICAL SYSTEM,An electrical short in the high voltage battery system increases the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+25V548000,20250825,20250912,KIA,K4,2025,ENGINE,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+25V548000,20250825,20250912,KIA,SORENTO,2025,ENGINE,A loss of drive power increases the risk of a crash.,No,No,시동 꺼짐 · 동력 상실
+25V549000,20250825,20251023,HYUNDAI,TUCSON,2025,ENGINE,A loss of drive power increases the risk of a crash. An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V549000,20250825,20251023,HYUNDAI,SANTA FE,2025,ENGINE,A loss of drive power increases the risk of a crash. An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V549000,20250825,20251023,HYUNDAI,SANTA FE,2026,ENGINE,A loss of drive power increases the risk of a crash. An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V549000,20250825,20251023,HYUNDAI,TUCSON,2026,ENGINE,A loss of drive power increases the risk of a crash. An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire. ,No,No,"화재, 시동 꺼짐 · 동력 상실"
+25V649000,20250925,20260123,KIA,SORENTO,2021,VISIBILITY,A fire increases the risk of injury.,No,No,화재
+25V649000,20250925,20260123,KIA,SORENTO,2021,ELECTRICAL SYSTEM,A fire increases the risk of injury.,No,No,화재
+25V649000,20250925,20260123,KIA,SORENTO,2022,VISIBILITY,A fire increases the risk of injury.,No,No,화재
+25V649000,20250925,20260123,KIA,SORENTO,2022,ELECTRICAL SYSTEM,A fire increases the risk of injury.,No,No,화재
+25V649000,20250925,20260123,KIA,SORENTO,2023,VISIBILITY,A fire increases the risk of injury.,No,No,화재
+25V649000,20250925,20260123,KIA,SORENTO,2023,ELECTRICAL SYSTEM,A fire increases the risk of injury.,No,No,화재
+25V659000,20251002,20251022,HYUNDAI,SANTA FE,2024,ELECTRICAL SYSTEM,An electrical short increases the risk of a fire.,No,No,화재
+25V659000,20251002,20251022,HYUNDAI,SANTA FE,2025,ELECTRICAL SYSTEM,An electrical short increases the risk of a fire.,No,No,화재
+25V794000,20251117,20260116,KIA,K5,2022,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V794000,20251117,20260116,KIA,K5,2021,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V794000,20251117,20260116,KIA,K5,2023,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V794000,20251117,20260116,KIA,K5,2024,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V796000,20251117,20260309,HYUNDAI,SONATA,2020,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V796000,20251117,20260309,HYUNDAI,SONATA,2021,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V796000,20251117,20260309,HYUNDAI,SONATA,2022,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V796000,20251117,20260309,HYUNDAI,SONATA,2023,FUEL_PROP,"A melted fuel tank can leak, increasing the risk of a fire.",No,No,화재
+25V809000,20251120,20251229,HYUNDAI,SANTA FE HYBRID,2026,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,HYUNDAI,SANTA CRUZ,2026,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,HYUNDAI,SANTA CRUZ,2025,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,HYUNDAI,TUCSON,2025,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,GENESIS,GV70,2026,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,HYUNDAI,SANTA FE HYBRID,2025,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,HYUNDAI,SANTA FE,2026,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V809000,20251120,20251229,HYUNDAI,SANTA FE,2025,AIR BAGS,Side curtain air bags that do not deploy as intended increase the risk of injury in a crash. ,No,No,에어백
+25V833000,20251201,20260126,GENESIS,G90,2023,ELECTRICAL SYSTEM,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2023,ADAS,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2024,ELECTRICAL SYSTEM,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2024,ADAS,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2025,ELECTRICAL SYSTEM,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2025,ADAS,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2026,ELECTRICAL SYSTEM,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V833000,20251201,20260126,GENESIS,G90,2026,ADAS,"Sudden, unintended braking increases the risk of a crash.",No,No,제동 상실 · 저하
+25V893000,20251218,20260511,HYUNDAI,TUCSON,2022,TRAILER HITCHES,Nonfunctioning trailer lights can increase the risk of a crash. A short circuit can increase the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+25V893000,20251218,20260511,HYUNDAI,TUCSON,2023,TRAILER HITCHES,Nonfunctioning trailer lights can increase the risk of a crash. A short circuit can increase the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"
+25V893000,20251218,20260511,HYUNDAI,TUCSON,2024,TRAILER HITCHES,Nonfunctioning trailer lights can increase the risk of a crash. A short circuit can increase the risk of a fire.,No,Yes,"화재, 운행 중지 · 실외 주차 권고"

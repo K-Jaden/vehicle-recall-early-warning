@@ -9,10 +9,13 @@
                        + 성능 (ROC-AUC, PR-AUC)
     5 채점 A            위험한 리콜이 난 곳을 리콜 전 12개월 안에 상위 20에 올렸나
     6 채점 B            매달 새로 낸 경보 20곳이 12개월 안에 위험한 리콜로 이어졌나
+    6-1 설정 때 보지 않은 기간   2022-07 이후만 따로 본 채점 A · B
     7 참고: 두 순위 합치기
     8 한눈에            요약 표와 짝비교 표 (발표 장표가 읽는다)
 
-실행    python -X utf8 scripts/final/early_warning.py      (처음에는 XGBoost 재학습 몇 분, 두 번째부터는 저장본을 읽는다)
+XGBoost 설정(나무 200 · 학습률 0.03 · 깊이 2 · 잎 최소 가중치 5 · 양성 가중)은 02_tune_xgboost.py에서 골랐다.
+
+실행    python -X utf8 scripts/final/03_early_warning.py      (처음에는 XGBoost 재학습 몇 분, 두 번째부터는 저장본을 읽는다)
 결과    reports/final/
 """
 # %% 0. 설정
@@ -26,21 +29,11 @@ from scipy.stats import binomtest
 from sklearn.metrics import average_precision_score, roc_auc_score
 from xgboost import XGBClassifier
 
-ROOT = Path(__file__).resolve().parents[2]
-RAW = ROOT / "data" / "raw"
-SRC = RAW / "llm_v0.7_frozen_20261126"
-OUT = ROOT / "reports" / "final"
+from common import DANGER, PANEL, RAW_RECALLS, RAW_TSBS, RESULT_OUT as OUT, ROOT, TEAM_RECALLS, mon
+
 XGB_CACHE = ROOT / "data" / "processed" / "final_xgb14_all.parquet"     # 모든 신고 기준 (보증 필터 없음)
 XGB28_CACHE = ROOT / "data" / "processed" / "final_xgb28_all.parquet"   # 참고용 예전 28개
 SEED, N_BOOT = 42, 2000
-
-
-def mon(s) -> int:
-    """'2017-01'이나 '20170115'를 달 번호로 (2015-01 = 0)"""
-    s = str(s).replace("-", "")
-    return (int(s[:4]) - 2015) * 12 + int(s[4:6]) - 1
-
-
 START, LAST = mon("2017-01"), mon("2025-06")   # 순위를 매기는 기간
 TOP = 20        # 매달 점검할 곳
 WINDOW = 12     # 채점 A: 리콜 전 몇 개월 안에 잡았나
@@ -52,28 +45,18 @@ PAIRS = [(SEV, CNT), (XGB, CNT), (XGB, SEV), (XGB, OLD)]                      # 
 
 
 # %% 1. 데이터
-panel = pd.read_csv(SRC / "3_merged" / "panel_6month_with_llm.csv", encoding="utf-8-sig")
+panel = pd.read_csv(PANEL, encoding="utf-8-sig")
 panel["m"] = panel["기준월"].map(mon)
 panel["kid"] = panel.groupby(["차종", "부품"]).ngroup()          # 차종 x 부품 번호
 panel = panel.sort_values(["kid", "m"]).reset_index(drop=True)
 PART = [c for c in panel.columns if c.startswith("부품_")]        # 부품 더미 21개
 
-recalls = pd.read_csv(SRC / "2_team_source" / "recalls_model_year_part.csv", encoding="utf-8-sig")
+recalls = pd.read_csv(TEAM_RECALLS, encoding="utf-8-sig")
 recalls["rm"] = recalls["리콜신고일"].map(mon)
 
 
-# %% 2. 위험한 리콜: 결과 설명(CONEQUENCE_DEFECT)에 아래 표현이 하나라도 있거나, 운행 중지 · 실외 주차 권고
-DANGER = {
-    "화재": r"\bfire",
-    "시동 꺼짐 · 동력 상실": r"stall|loss of (motive |drive )?power(?! steer)|lose (motive |drive )?power(?! steer)|loss of propulsion|"
-                       r"(engine|vehicle) (may |can )?(shut|turn)s? off|unable to (move|accelerate)",
-    "제동 상실 · 저하": r"(reduced|loss of|lose|decreased|diminished) (the )?brak|brak\w* (performance|capability|ability|fail)|"
-                   r"stopping distance|unable to stop|unintended brak",
-    "조향 상실": r"loss of steering|lose steering|steering (control|lock)|loss of (vehicle )?control",
-    "의도치 않은 움직임": r"roll ?away|vehicle (may )?roll|unintend\w* (movement|accelerat|motion)|unexpected(ly)? (movement|move|accelerat)",
-    "에어백": r"air ?bag",
-}
-camp = pd.read_csv(RAW / "recalls" / "us_recalls_hk_2015_2025.csv", encoding="utf-8", encoding_errors="replace",
+# %% 2. 위험한 리콜: 결과 설명(CONEQUENCE_DEFECT)에 위험 표현(common.DANGER)이 하나라도 있거나, 운행 중지 · 실외 주차 권고
+camp = pd.read_csv(RAW_RECALLS, encoding="utf-8", encoding_errors="replace",
                    low_memory=False).drop_duplicates("CAMPNO")
 text = camp.CONEQUENCE_DEFECT.fillna("").str.lower()
 camp["위험"] = (text.map(lambda t: any(re.search(p, t) for p in DANGER.values()))
@@ -190,7 +173,7 @@ SAME_DEFECT_TSB = {
     ("ELANTRA", "POWER TRAIN"): [10217250],
     ("KONA", "POWER TRAIN"): [10217250],
 }
-tsb = pd.read_csv(RAW / "tsbs" / "us_tsbs_hk_2015_2025.csv", encoding="utf-8", encoding_errors="replace", low_memory=False)
+tsb = pd.read_csv(RAW_TSBS, encoding="utf-8", encoding_errors="replace", low_memory=False)
 tsb = tsb[tsb.NHTSA_ID.isin({i for v in SAME_DEFECT_TSB.values() for i in v})]
 tsb_m = (pd.to_datetime(tsb.MFR_COMM_DATE.fillna(tsb.DATE_ADDED).astype(str).str[:8], format="%Y%m%d", errors="coerce")
            .pipe(lambda d: (d.dt.year - 2015) * 12 + d.dt.month - 1).groupby(tsb.NHTSA_ID).min().to_dict())
@@ -263,6 +246,17 @@ for (a, b), r in paired.items():
     print(f"    {a} − {b}: {r['B 적중 차이']:+d}건 [95% {r['B 하한']:+.0f} ~ {r['B 상한']:+.0f}]")
 
 
+# %% 6-1. 설정 때 보지 않은 기간: 설정은 2021-12까지만 보고 골랐으므로, 그 뒤(2022-07~)만 따로 채점한다
+LATE = mon("2022-07")
+late = pd.DataFrame({
+    "A 위험한 리콜": {n: int((rec.기준_m >= LATE).sum()) for n in METHODS},
+    "A 상위 20": {n: int(((rec.기준_m >= LATE) & (rec[n] <= TOP)).sum()) for n in METHODS},
+    "B 경보": {n: int((al[n].m >= LATE).sum()) for n in METHODS},
+    "B 적중": {n: int(al[n].loc[al[n].m >= LATE, "적중"].sum()) for n in METHODS},
+})
+print("\n[6-1] 2022-07 이후만 (설정을 고를 때 보지 않은 기간)\n" + late.to_string())
+
+
 # %% 7. 참고: 두 순위 합치기 — 위험 신고 6건 이상인 곳을 먼저, 남은 칸은 XGBoost (후보는 안전 부품만)
 panel["결합"] = np.where(panel.sev_ge2_6m >= 6, 1000 + panel.sev_ge2_6m + panel.xgb, panel.xgb)
 sc["결합"] = panel.loc[sc.index, "결합"].groupby(sc.m).rank(method="first", ascending=False)
@@ -295,6 +289,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 summary.to_csv(OUT / "요약.csv", encoding="utf-8-sig")
 paired.to_csv(OUT / "짝비교.csv", index=False, encoding="utf-8-sig")
 perf.to_csv(OUT / "성능_AUC.csv", encoding="utf-8-sig")
+late.to_csv(OUT / "2022-07이후.csv", encoding="utf-8-sig")
 rec.to_csv(OUT / "A_위험한리콜별_최고순위.csv", index=False, encoding="utf-8-sig")
 by_n.to_csv(OUT / "A_신고수구간별.csv", encoding="utf-8-sig")
 pd.concat([a.assign(방법=n) for n, a in {**al, "결합": al_mix}.items()]).to_csv(OUT / "B_경보목록.csv", index=False, encoding="utf-8-sig")

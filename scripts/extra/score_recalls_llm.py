@@ -7,18 +7,18 @@
       (신고는 '실제로 일어난 일'만 채점하지만, 리콜 결과 설명은 '일어날 수 있는 일'이므로 적힌 결과 중 가장 심한 것으로 매긴다)
 
 대상은 팀 리콜 파일(recalls_model_year_part.csv)에 있는 캠페인 326건이다. 리콜 공지는 NHTSA 공개 자료라 개인정보가 없다.
-다 끝나면 단어 규칙(early_warning.py의 위험한 리콜)과 Claude 점수(data/processed/recall_consequence_claude_v1.csv, 있으면)와 비교한다.
+다 끝나면 단어 규칙(scripts/final의 위험한 리콜)과 Claude 점수(data/processed/recall_consequence_claude_v1.csv, 있으면)와 비교한다.
 
 준비
     pip install google-genai python-dotenv
     API 키: 환경변수 GEMINI_API_KEY 또는 저장소 루트 .env 에 GEMINI_API_KEY=... (키는 코드 · 로그 · 채팅에 남기지 않는다)
 
 실행
-    python -X utf8 scripts/final/score_recalls_llm.py --estimate          # 비용 어림 (호출 없음)
-    python -X utf8 scripts/final/score_recalls_llm.py --dry-run           # 첫 요청 모양만 출력 (호출 없음 · 키 불필요)
-    python -X utf8 scripts/final/score_recalls_llm.py --limit 5           # 시험으로 5건
-    python -X utf8 scripts/final/score_recalls_llm.py                     # 전체 326건 (중단 후 같은 명령으로 이어 하기)
-    python -X utf8 scripts/final/score_recalls_llm.py --summarize-only    # 호출 없이 저장된 응답으로 표만 다시 만들기
+    python -X utf8 scripts/extra/score_recalls_llm.py --estimate          # 비용 어림 (호출 없음)
+    python -X utf8 scripts/extra/score_recalls_llm.py --dry-run           # 첫 요청 모양만 출력 (호출 없음 · 키 불필요)
+    python -X utf8 scripts/extra/score_recalls_llm.py --limit 5           # 시험으로 5건
+    python -X utf8 scripts/extra/score_recalls_llm.py                     # 전체 326건 (중단 후 같은 명령으로 이어 하기)
+    python -X utf8 scripts/extra/score_recalls_llm.py --summarize-only    # 호출 없이 저장된 응답으로 표만 다시 만들기
 
 결과
     data/interim/llm/recall_consequence_<모델>_v1.jsonl   원본 응답 (git 밖)
@@ -39,6 +39,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "final"))
+from common import DANGER  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw" / "recalls" / "us_recalls_hk_2015_2025.csv"
@@ -67,17 +70,7 @@ SCHEMA = {
     "additionalProperties": False,
 }
 
-# 단어 규칙: early_warning.py · recall_steps.py의 위험한 리콜과 같다
-DANGER = {
-    "화재": r"\bfire",
-    "시동 꺼짐 · 동력 상실": r"stall|loss of (motive |drive )?power(?! steer)|lose (motive |drive )?power(?! steer)|loss of propulsion|"
-                       r"(engine|vehicle) (may |can )?(shut|turn)s? off|unable to (move|accelerate)",
-    "제동 상실 · 저하": r"(reduced|loss of|lose|decreased|diminished) (the )?brak|brak\w* (performance|capability|ability|fail)|"
-                   r"stopping distance|unable to stop|unintended brak",
-    "조향 상실": r"loss of steering|lose steering|steering (control|lock)|loss of (vehicle )?control",
-    "의도치 않은 움직임": r"roll ?away|vehicle (may )?roll|unintend\w* (movement|accelerat|motion)|unexpected(ly)? (movement|move|accelerat)",
-    "에어백": r"air ?bag",
-}
+# 단어 규칙(위험한 리콜)은 scripts/final/common.py의 DANGER를 그대로 쓴다
 
 
 class Fatal(Exception):

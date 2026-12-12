@@ -1,94 +1,92 @@
 # vehicle-recall-early-warning
-Early-warning model that predicts vehicle recalls from NHTSA consumer complaints, LLM-scored symptoms, and manufacturer technical service bulletins.
 
-> **Status:** 초기 단계. 데이터 전처리 · EDA 진행 중이며, `docs/`의 기준 문서는 초안이다 (LLM 점수화 실행 전에 동결한다).
+미국 NHTSA 소비자 결함신고를 LLM으로 읽어, **위험한 리콜**이 날 차종 · 부품을 미리 찾는 조기경보 모델 (빅데이터분석실무 5조).
 
-## 개요
+> **Status:** 최종본. 발표 자료(최종발표_핵심)의 숫자는 모두 `scripts/final/`의 세 스크립트로 다시 만들 수 있다.
 
-소비자 결함신고의 **양**(얼마나 늘었나)과 **내용**(어떤 증상인가), 제조사 **기술공지**를 함께 분석해 "이 차종 · 부품이 몇 달 안에 리콜될까?"를 예측한다. 리콜 가능성이 높은 차종 · 부품의 순위와 근거 신고 요약을 제공해, 결함 차량이 리콜 전까지 도로에 노출되는 기간을 줄이는 것이 목표다.
+## 한 줄 요약
 
-- 범위: 현대 · 기아, 2015–2025
-- 분석 단위: 차종 × 연식 × 부품 × 월
-- 예측 대상: N개월(기본 6, 3 · 12 비교) 안에 해당 단위가 리콜되는가 (0 / 1)
-- 국내 적용성: 미국 신고 기반 예측을 한국 리콜로 재확인
+매달 점검할 곳 20곳을 고를 때, **위험 신고 수 + 안전 부품만 보는 XGBoost**가 신고 수 순위보다 위험한 리콜을 더 많이, 더 일찍 잡는다. 특히 신고가 적은 곳에서 차이가 크다.
 
-## 접근: 입력을 하나씩 추가하는 어블레이션
+## 무엇을 했나
 
-같은 데이터 · 같은 시간 분할에서 입력만 추가해 각 정보의 효과를 분리한다.
+| 단계 | 내용 |
+|---|---|
+| 데이터 | NHTSA 결함신고 · 리콜 · 제조사 기술공지, 현대 · 기아 · 제네시스, 2015–2025 |
+| 분석 단위 | 차종 × 부품 × 월 패널 (2017-01 ~ 2025-06에 순위를 매긴다) |
+| 위험 신고 | 신고 글을 Gemini 2.5 Flash-Lite(프롬프트 v0.7)로 0–3점 채점, **2점 이상** |
+| 위험한 리콜 | 리콜 공지의 결과 설명(CONEQUENCE_DEFECT)에 화재 · 시동 꺼짐 / 동력 상실 · 제동 상실 · 조향 상실 · 의도치 않은 움직임 · 에어백 표현이 있거나, 운행 중지 · 실외 주차 권고가 붙은 캠페인 (326건 중 **191건**) |
+| 비교한 순위 | ① 신고 수(최근 6개월) ② 위험 신고 수(최근 6개월) ③ XGBoost |
+| XGBoost | 입력 14개 = 안전 부품 12개(0/1) + 위험 신고 수 2개(최근 3개월, 그 앞 3개월). 3개월마다 그때까지의 자료로만 다시 학습(34번), 정답이 정해지지 않은 최근 6개월은 학습에서 뺀다 |
+| 설정 | 2021-12까지 자료로 시간 순서 교차검증 3번, 48가지 중 PR-AUC 1위: 나무 200 · 학습률 0.03 · 깊이 2 · 잎 최소 가중치 5 · 양성 가중 |
 
-| 실험 | 모델 | 입력 |
-|---|---|---|
-| A (대조군) | 로지스틱 회귀 | 월별 신고 건수 |
-| B (대조군) | XGBoost | 정형 정보 (Li et al., 2025 방식) |
-| C | XGBoost | B + LLM 신고 글 점수 |
-| D | XGBoost | C + 제조사 기술공지 |
+## 결과
 
-단순 기준선(신고 건수 상위 k개)을 못 이기면 모델을 쓸 이유가 없으므로 반드시 함께 비교한다.
+| 방법 | 채점 A (129곳 중) | 채점 B (경보 1,800건 중) | ROC-AUC | PR-AUC |
+|---|---|---|---|---|
+| 신고 수 순위 | 22 | 72 | 0.694 | 0.038 |
+| 위험 신고 수 순위 | 26 | 71 | 0.692 | 0.047 |
+| **XGBoost (입력 14개)** | **35** | **97** | **0.785** | **0.048** |
 
-## 평가
+- **채점 A**: 위험한 리콜이 난 곳을 리콜 전 12개월 안에 한 번이라도 월 상위 20에 올렸나.
+- **채점 B**: 매달 새로 낸 경보 20곳 가운데 12개월 안에 위험한 리콜로 이어진 것 (무작위면 약 44건).
+- 짝비교(같은 달 · 같은 리콜): B에서 XGBoost − 신고 수 **+25건 [95% +15 ~ +34]**. A에서 위험 신고 수가 신고 수보다 앞선 리콜이 90 : 32 (p < 0.001).
+- 리콜 전 신고가 10건 이하인 92곳: 신고 수 0곳, 위험 신고 수 1곳, XGBoost 15곳.
+- 설정을 고를 때 보지 않은 2022-07 이후만 봐도 경보 480건 중 XGBoost 38건, 위험 신고 수 26건, 신고 수 28건.
 
-- 시간 순서 분할: 학습 2015–2020 / 검증 2021 / 평가 2022–2025 (무작위 섞기 없음, `configs/split.yaml`)
-- 매월 시점 재현: 그달까지의 신고만 보고 순위를 매기고, 이후 6개월의 리콜로 채점
-- 지표: Precision@k, Recall@k, 선행기간, PR-AUC (Accuracy는 리콜 비율이 낮아 사용하지 않음)
-- 위험 리콜(화재 · 동력 상실 등)은 선행기간을 별도 보고
-- 누수 방지: 리콜 발표 이후 신고 제외, 반복 리콜은 첫 리콜만 사용
-- LLM 점수 신뢰도: 신고 약 200건을 사람이 판단해 일치도 확인
+전체 표는 [`reports/final/`](reports/final)에 있다.
 
-## 데이터
-
-데이터 파일은 레포에 포함되지 않는다. 출처 · 규칙은 [`data/README.md`](data/README.md)를 본다.
-
-| 이름 | 출처 | 용도 |
-|---|---|---|
-| 미국 결함신고 | NHTSA | 예측 입력 (신고 추이 · 증상 글) |
-| 미국 리콜 | NHTSA | 정답 |
-| 제조사 기술공지 | NHTSA | 추가 신호 |
-| 국내 리콜 | 한국교통안전공단 (공공데이터포털) | 국내 적용성 검증 |
-
-## 레포 구조
-
-```
-data/          # raw · interim · processed는 gitignore, README.md와 manifest.json만 추적
-notebooks/     # 번호_이름.ipynb (예: 01_eda_complaints.ipynb), 출력은 nbstripout으로 제거
-src/           # 전처리 · 라벨링 · 피처 · 평가 코드
-scripts/       # download_data.py 등 실행 스크립트
-configs/       # data_sources.yaml, split.yaml (실험 설정은 코드가 아니라 여기서 바꾼다)
-docs/          # filter-criteria.md, llm-codebook.md, matching-rules.md
-reports/       # 그림, 발표자료
-DECISIONS.md   # 설계 결정과 문제 해결 기록
-```
-
-## 시작하기
+## 실행
 
 ```bash
-python -m venv .venv
-.venv\Scripts\activate            # macOS / Linux: source .venv/bin/activate
 pip install -r requirements.txt
-nbstripout --install              # 노트북 출력 자동 제거 (클론 후 최초 1회)
-copy .env.example .env            # macOS / Linux: cp .env.example .env  → LLM 키 입력 (커밋 금지)
-python scripts/download_data.py --dry-run
+python -X utf8 scripts/final/01_data.py          # 전처리 단계 CSV · 전처리 전후 비교 → reports/전처리 데이터/
+python -X utf8 scripts/final/02_tune_xgboost.py  # XGBoost 설정 탐색 (1분 안쪽) → reports/final/XGBoost_설정탐색.csv
+python -X utf8 scripts/final/03_early_warning.py # 위험한 리콜 · 세 순위 · 채점 A / B · AUC → reports/final/
 ```
 
-## 문서
+`03`은 처음 한 번 XGBoost를 34번 재학습해 `data/processed/`에 저장하고(1분 안팎), 그다음부터는 저장본을 읽는다.
+세 스크립트는 서로의 결과를 읽지 않으므로 어떤 순서로 돌려도 된다.
 
-| 문서 | 내용 |
-|---|---|
-| [`docs/filter-criteria.md`](docs/filter-criteria.md) | 텍스트 사용 · 제외 기준과 단계별 잔존 건수표 |
-| [`docs/llm-codebook.md`](docs/llm-codebook.md) | LLM 점수 항목 · 척도 · 앵커 · 검증 프로토콜 |
-| [`docs/matching-rules.md`](docs/matching-rules.md) | 신고 ↔ 리콜 · 기술공지 매칭과 라벨 생성 규칙 |
-| [`DECISIONS.md`](DECISIONS.md) | 설계 결정 기록 |
+### 데이터 놓는 곳 (저장소에는 넣지 않는다)
 
-## 진행 상태
+```
+data/raw/
+  recalls/us_recalls_hk_2015_2025.csv        NHTSA 리콜 원본
+  complaints/us_complaints_hk_2015_2025.csv  NHTSA 신고 원본 (01의 전처리 전후 비교에만 쓴다)
+  tsbs/us_tsbs_hk_2015_2025.csv              NHTSA 제조사 기술공지 (03의 채점 A 기준 시점)
+  llm_v0.7_frozen_20261126/                  팀 공유 압축 파일을 푼 것
+    1_llm_scores/llm_scores_g25fl_v0.7_share.csv
+    2_team_source/{complaints,recalls}_model_year_part.csv
+    3_merged/panel_6month_with_llm.csv
+```
 
-- [x] 주제 확정
-- [x] 레포 템플릿
-- [ ] 데이터 다운로드 · 기술공지 / 국내 리콜 URL 확정
-- [ ] EDA (라벨 양성 개수, 신고 희소성, 텍스트 점검)
-- [ ] 필터 기준 v1 동결
-- [ ] LLM 코드북 v1 동결
-- [ ] 라벨 생성 · 실험 A / B
-- [ ] LLM 점수화 · 실험 C / D
-- [ ] 평가 · 한국 리콜 검증
+원본 받는 방법은 [`data/README.md`](data/README.md)와 `scripts/download_data.py`를 본다.
+신고 원문에는 개인정보가 섞일 수 있어 원문과 LLM 근거 문장은 어떤 결과 파일에도 넣지 않는다.
+
+## 구조
+
+```
+scripts/final/
+  common.py              경로 · 위험한 리콜 단어 규칙 · 달 번호 (세 스크립트가 함께 쓴다)
+  01_data.py             원본 → 1차 전처리 → 위험한 리콜 · 위험 신고, 전처리 전후 비교표
+  02_tune_xgboost.py     XGBoost 설정 고르기 (GridSearchCV, 시간 순서 3폴드, PR-AUC)
+  03_early_warning.py    발표 흐름 그대로: 위험한 리콜 → 세 순위 → 성능 → 채점 A · B → 2022-07 이후 → 요약
+scripts/extra/
+  score_recalls_llm.py   참고: 리콜 결과 설명을 신고와 같은 LLM 설정으로 0–3점 채점해 단어 규칙과 비교 (GEMINI_API_KEY 필요)
+configs/prompts/         위 리콜 채점 프롬프트
+reports/전처리 데이터/    01의 결과 (원본_리콜 · 1차전처리_리콜 · 1차전처리_신고 · 위험리콜 · 위험신고 · 전처리_전후비교)
+reports/final/           02 · 03의 결과 (요약 · 짝비교 · 성능_AUC · A_* · B_경보목록 · 2022-07이후 · XGBoost_설정탐색)
+```
+
+신고 글의 LLM 채점 코드(`scripts/score_complaints.py`, 프롬프트 v0.7)와 패널을 만든 코드는 팀 브랜치 `llm-and-baseline`에 있고, 여기서는 그 결과를 동결한 `llm_v0.7_frozen_20261126`를 입력으로 쓴다.
+
+## 한계
+
+- 안전 부품 12개는 부품별 결과를 본 뒤 정한 목록이라 정답 정의와 일부 겹친다.
+- XGBoost 설정은 위험 여부와 상관없는 '6개월 안 첫 리콜'을 정답으로, 입력 28개(신고 수 5 + 부품 21 + 위험 신고 수 2)로 골라 최종 모델에 그대로 썼다.
+- LLM 점수는 사람 판단(44건)과 2점 이상 여부 일치 0.80, kappa 0.56으로 사람보다 평균 0.5점 높게 매기는 경향이 있다.
+- 위험 신고가 많이 쌓인 곳(리콜 전 신고 31건 이상)은 위험 신고 수 순위가 XGBoost보다 잘 잡는다 (16곳 vs 11곳). 두 순위를 합쳐 봐도 매달 20칸을 나눠 써서 XGBoost보다 낫지 않았다.
 
 ## 라이선스
 
